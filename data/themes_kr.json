@@ -1,8 +1,8 @@
 {
- "_updated": "2026-11-30T18:07:56",
+ "_updated": "2026-12-01T13:48:22",
  "mkt": "kr",
  "benchmark": "KOSPI",
- "riskOff": true,
+ "riskOff": false,
  "caveat": "가격(추세) 기반 상대 판단 — 밸류에이션·실적·수급 미반영. 매수/매도 신호가 아닌 비중 참고지표입니다.",
  "count": 7,
  "themes": [
@@ -15,53 +15,53 @@
    "warns": [
     "하락추세 가능 — 저가매수 아님"
    ],
-   "conf": 81,
+   "conf": 80,
    "confBand": "높음",
-   "score": -85,
+   "score": -83,
    "pts": [
-    "최근 6개월 -46.6% · KOSPI 대비 -7.7%p — 지수 하회 (12개월 +48.8%)",
+    "최근 6개월 -41.7% · KOSPI 대비 -6.3%p — 지수 하회 (12개월 +62.1%)",
     "구성 4종목 중 0개 50일선 위 · 0개 3개월 상승 — 폭 0%, 참여 제한적",
-    "52주 고점 대비 -53.5% · 20일 이격 -5.4% · 변동성 지수 대비 1.5배 — 종합 -85/100 (리스크 −0)"
+    "52주 고점 대비 -49.3% · 20일 이격 +4.4% · 변동성 지수 대비 1.4배 — 종합 -83/100 (리스크 −0)"
    ],
-   "perf": 7.8,
+   "perf": 1.15,
    "lead": {
-    "name": "리노공업",
-    "pct": 12.09
+    "name": "한미반도체",
+    "pct": 3.28
    },
    "picks": [
     {
      "name": "삼성전자",
-     "pct": 4.55
+     "pct": 0.78
     },
     {
      "name": "SK하이닉스",
-     "pct": 5.41
+     "pct": 1.86
     },
     {
      "name": "한미반도체",
-     "pct": 9.14
+     "pct": 3.28
     },
     {
      "name": "리노공업",
-     "pct": 12.09
+     "pct": -1.3
     }
    ],
    "cat": {
-    "ti": "[ETF 시황] SK하이닉스 레버리지 20% 폭등…MLCC 테마 8.41%↑",
-    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtRHhBTHJtM1EwRGROUGVsa3BxSzdZTnNHWmYwb1dub1gzQ1p2Mm9JVnhYc0VQN1Bkak0yNmY3TWZ2dU8tRU1YMksycE4wTnlVWldwWk1LSzA1dFo0?oc=5",
-    "src": "뉴스핌",
-    "tm": "10시간 전"
+    "ti": "SK하이닉스, ‘2026년 지역사회공헌 인정의 날’ 5년 연속 ‘인정기업’ 선정… 장관 표창 · 특별상 수상",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkS2V5a2V0ZnAwcUFOLTFDT2VIZ2wyMnZ5M2hvMVBYdGlmWUl0d3Zya1NXd2VpczBzajAtc1daODdqcmVBMzhUY0hzX1hiTTV2TTZIWG9vbFlEYjNoSE45c2dVeURBTncxVUp3eGQzSDBXYlNkdkZBVnhHSQ?oc=5",
+    "src": "SK hynix",
+    "tm": "7시간 전"
    },
    "metrics": {
-    "r126": -0.4661,
-    "rs": -0.077,
+    "r126": -0.4169,
+    "rs": -0.0625,
     "breadth": 0.0,
-    "ext20": -0.054,
-    "rsi14": 42.3,
-    "volRatio": 1.47,
-    "curDD": -0.535,
+    "ext20": 0.0439,
+    "rsi14": 49.5,
+    "volRatio": 1.43,
+    "curDD": -0.4935,
     "penalty": 0,
-    "driver": -85
+    "driver": -83
    }
   },
   {
@@ -75,51 +75,51 @@
    ],
    "conf": 83,
    "confBand": "높음",
-   "score": -96,
+   "score": -94,
    "pts": [
-    "최근 6개월 -52.0% · KOSPI 대비 -13.1%p — 지수 하회 (12개월 -17.6%)",
+    "최근 6개월 -46.9% · KOSPI 대비 -11.5%p — 지수 하회 (12개월 -12.7%)",
     "구성 4종목 중 0개 50일선 위 · 0개 3개월 상승 — 폭 0%, 참여 제한적",
-    "52주 고점 대비 -57.4% · 20일 이격 +4.3% · 변동성 지수 대비 1.3배 — 종합 -96/100 (리스크 −0)"
+    "52주 고점 대비 -54.8% · 20일 이격 +10.5% · 변동성 지수 대비 1.2배 — 종합 -94/100 (리스크 −1)"
    ],
-   "perf": 6.58,
+   "perf": 2.45,
    "lead": {
-    "name": "현대로템",
-    "pct": 7.92
+    "name": "LIG넥스원",
+    "pct": 4.0
    },
    "picks": [
     {
      "name": "한화에어로스페이스",
-     "pct": 5.74
+     "pct": 1.47
     },
     {
      "name": "LIG넥스원",
-     "pct": 7.31
+     "pct": 4.0
     },
     {
      "name": "현대로템",
-     "pct": 7.92
+     "pct": 1.2
     },
     {
      "name": "한국항공우주",
-     "pct": 5.36
+     "pct": 3.14
     }
    ],
    "cat": {
-    "ti": "‘녹지 않는’ 첨단 군복 개발…섬유도 K-방산",
-    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkczEySjhSVHIyTi01LXhILTNJQVViQUlEWGhRT3VIM0tReXZQYnluWDVudEhJakYxOHlvNVdlOHpvWEdYbGZXSTF1Y05LQlZ4OUdSUGVPNmhhT3RIZzhRUEVveVZ5Zw?oc=5",
-    "src": "KBS 뉴스",
-    "tm": "7시간 전"
+    "ti": "한화에어로스페이스, 6개월 만에 대전사업장 정상화 준비",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XbWxNbG9PVFRsR3BtdlZVQWFIUTF3c1JMZTlOWkZiSXVleWtwWTVuYzFyei1xTGdwSHQ1YUNidFlkQmtERzFnbVlhcjNCRlN3SUFBWTJodEdESWFwcXNFVUlnRWlodw?oc=5",
+    "src": "디일렉",
+    "tm": "11시간 전"
    },
    "metrics": {
-    "r126": -0.52,
-    "rs": -0.1308,
+    "r126": -0.4693,
+    "rs": -0.1149,
     "breadth": 0.0,
-    "ext20": 0.0429,
-    "rsi14": 47.5,
-    "volRatio": 1.26,
-    "curDD": -0.574,
-    "penalty": 0,
-    "driver": -96
+    "ext20": 0.1048,
+    "rsi14": 53.4,
+    "volRatio": 1.19,
+    "curDD": -0.5485,
+    "penalty": 1,
+    "driver": -93
    }
   },
   {
@@ -131,53 +131,53 @@
    "warns": [
     "하락추세 가능 — 저가매수 아님"
    ],
-   "conf": 84,
+   "conf": 83,
    "confBand": "높음",
    "score": -100,
    "pts": [
-    "최근 6개월 -58.5% · KOSPI 대비 -19.6%p — 지수 하회 (12개월 -13.1%)",
+    "최근 6개월 -47.7% · KOSPI 대비 -12.3%p — 지수 하회 (12개월 -0.4%)",
     "구성 4종목 중 0개 50일선 위 · 0개 3개월 상승 — 폭 0%, 참여 제한적",
-    "52주 고점 대비 -64.8% · 20일 이격 -1.0% · 변동성 지수 대비 1.7배 — 종합 -100/100 (리스크 −2)"
+    "52주 고점 대비 -59.6% · 20일 이격 +14.6% · 변동성 지수 대비 1.6배 — 종합 -100/100 (리스크 −8)"
    ],
-   "perf": 7.65,
+   "perf": 5.43,
    "lead": {
-    "name": "두산에너빌리티",
-    "pct": 8.4
+    "name": "LS ELECTRIC",
+    "pct": 7.37
    },
    "picks": [
     {
      "name": "두산에너빌리티",
-     "pct": 8.4
+     "pct": 3.63
     },
     {
      "name": "HD현대일렉트릭",
-     "pct": 8.0
+     "pct": 5.96
     },
     {
      "name": "LS ELECTRIC",
-     "pct": 7.32
+     "pct": 7.37
     },
     {
      "name": "효성중공업",
-     "pct": 6.88
+     "pct": 4.75
     }
    ],
    "cat": {
-    "ti": "미국 원전·SMR 건설, 세액공제 30%…한국 원전 수출 과제",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAySkpPLS15LWI0d1JpeXZHSXRsNl9FMHFVWWZtUEluSzN0QTR1TXc0UFJXUVVnV1RXYWhaU2doWUNobGt3emZ5aThvOGt5bFF6T2dFNVh5T21kd1RibjJfSHJtTGQ?oc=5",
+    "ti": "SMR 공급망 선점 나선 창원대·서울대, 12월 1일 포럼",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jWGs4WWJDT2xxLUp0TjJtT3k4LXJRbE9XeUhvSWhWR1pvbUFZRGJ3MEJqMi1XeEZob05NbHFNWEZDc3labHF6LVhXWmJqRXlQTExFb0lXQl9UR2MtY3NOb1M2Y2c?oc=5",
     "src": "에너지안전신문",
-    "tm": "18시간 전"
+    "tm": "3시간 전"
    },
    "metrics": {
-    "r126": -0.5854,
-    "rs": -0.1962,
+    "r126": -0.4772,
+    "rs": -0.1228,
     "breadth": 0.0,
-    "ext20": -0.0096,
-    "rsi14": 43.6,
-    "volRatio": 1.68,
-    "curDD": -0.6478,
-    "penalty": 2,
-    "driver": -100
+    "ext20": 0.1458,
+    "rsi14": 54.5,
+    "volRatio": 1.62,
+    "curDD": -0.5961,
+    "penalty": 8,
+    "driver": -95
    }
   },
   {
@@ -189,51 +189,51 @@
    "warns": [
     "하락추세 가능 — 저가매수 아님"
    ],
-   "conf": 84,
+   "conf": 85,
    "confBand": "높음",
    "score": -100,
    "pts": [
-    "최근 6개월 -59.0% · KOSPI 대비 -20.1%p — 지수 하회 (12개월 -47.8%)",
+    "최근 6개월 -53.2% · KOSPI 대비 -17.8%p — 지수 하회 (12개월 -44.4%)",
     "구성 4종목 중 0개 50일선 위 · 0개 3개월 상승 — 폭 0%, 참여 제한적",
-    "52주 고점 대비 -59.8% · 20일 이격 -4.7% · 변동성 지수 대비 1.0배 — 종합 -100/100 (리스크 −0)"
+    "52주 고점 대비 -57.1% · 20일 이격 +2.5% · 변동성 지수 대비 0.9배 — 종합 -100/100 (리스크 −0)"
    ],
-   "perf": 5.41,
+   "perf": 3.12,
    "lead": {
-    "name": "한화오션",
-    "pct": 7.85
+    "name": "삼성중공업",
+    "pct": 6.82
    },
    "picks": [
     {
      "name": "HD한국조선해양",
-     "pct": 3.36
+     "pct": 0.63
     },
     {
      "name": "HD현대중공업",
-     "pct": 5.03
+     "pct": 1.17
     },
     {
      "name": "한화오션",
-     "pct": 7.85
+     "pct": 3.88
     },
     {
      "name": "삼성중공업",
-     "pct": 5.4
+     "pct": 6.82
     }
    ],
    "cat": {
-    "ti": "국제해운 첫 탄소요금 도입 갈림길…K-조선 수주 확대 기회",
-    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04d19aQVBrTFJaQV9sT1ByaE54SFJTb21NbHJzRV8wRFVvYmgyN2dFZHV6ajhhNG1VTHlNZWwtWWhOaWJBbG9VUDRDVkFJcVAxS0NLOGNlQmZfN0RCazV1QkJhZzktb1RzLXc2dw?oc=5",
-    "src": "ESG경제",
-    "tm": "12시간 전"
+    "ti": "중국 조선업계 공격적 증설에 K조선 수주 점유율 '위태', 친환경·고부가 특수선 개발 사활",
+    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEYXFLY3lfS2dpU1NmaGV5M1Fnb2JCVlVrQ0t6akp5dU9zZkxRaGJabFRwRnc0NWlXajNubFk4Z2pvd3N5c1o4Mm1qUVJEMXZjbDlucjFTTVJJUVp1NTktTTFkZFVsanZTX0FXd1NfcExvcUU?oc=5",
+    "src": "비즈니스포스트",
+    "tm": "6시간 전"
    },
    "metrics": {
-    "r126": -0.5897,
-    "rs": -0.2006,
+    "r126": -0.5319,
+    "rs": -0.1775,
     "breadth": 0.0,
-    "ext20": -0.0474,
-    "rsi14": 38.5,
-    "volRatio": 1.0,
-    "curDD": -0.5975,
+    "ext20": 0.0251,
+    "rsi14": 47.4,
+    "volRatio": 0.88,
+    "curDD": -0.5713,
     "penalty": 0,
     "driver": -100
    }
@@ -247,53 +247,53 @@
    "warns": [
     "하락추세 가능 — 저가매수 아님"
    ],
-   "conf": 63,
+   "conf": 64,
    "confBand": "보통",
-   "score": -55,
+   "score": -64,
    "pts": [
-    "최근 6개월 -34.6% · KOSPI 대비 +4.4%p — 지수 상회 (12개월 -7.6%)",
-    "구성 4종목 중 1개 50일선 위 · 1개 3개월 상승 — 폭 25%, 참여 제한적",
-    "52주 고점 대비 -42.1% · 20일 이격 +1.1% · 변동성 지수 대비 1.6배 — 종합 -55/100 (리스크 −1)"
+    "최근 6개월 -34.3% · KOSPI 대비 +1.2%p — 시장 수준 (12개월 -3.9%)",
+    "구성 4종목 중 1개 50일선 위 · 0개 3개월 상승 — 폭 13%, 참여 제한적",
+    "52주 고점 대비 -39.9% · 20일 이격 +5.3% · 변동성 지수 대비 1.5배 — 종합 -64/100 (리스크 −0)"
    ],
-   "perf": 8.46,
+   "perf": 0.25,
    "lead": {
-    "name": "에코프로비엠",
-    "pct": 13.44
+    "name": "포스코퓨처엠",
+    "pct": 1.59
    },
    "picks": [
     {
      "name": "LG에너지솔루션",
-     "pct": 4.8
+     "pct": 0.47
     },
     {
      "name": "삼성SDI",
-     "pct": 8.25
+     "pct": 0.85
     },
     {
      "name": "에코프로비엠",
-     "pct": 13.44
+     "pct": -1.89
     },
     {
      "name": "포스코퓨처엠",
-     "pct": 7.35
+     "pct": 1.59
     }
    ],
    "cat": {
-    "ti": "광명시, 전기차 배터리 이상 발열 잡는다…AI 안전망 구축",
-    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YLTMtNUNhWlhaMFdyTTg4OWFuZUVHc2hQV1hIMVhONkhSVXRiRTVWRi14ZTJrU0VmbEoyY0hsS2VZZFdvMGZYeXJDWGtISF9zczBlMVYtM2stM0ttb3RkRE5KN2llc0RTNHh1VnFMZXRIZUo10gF0QVVfeXFMT1gtMy01Q2FaWFowV3JNODg5YW5lRUdzaFBXWEgxWE42SFJVdGJFNVZGLXhlMmtTRWZsSjJjSGxLZVlkV28wZlh5ckNYa0hIX3NzMGUxVi0zay0zS21vdGRETko3aWVzRFM0eHVWcUxldEhlSjU?oc=5",
-    "src": "주간한국",
-    "tm": "9시간 전"
+    "ti": "보령서 전기차 배터리.컨테이너 창고 잇단 불...인명피해 없어",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOYm5IWG1LS2JUeXNRTW04T3hxbEZ6UXpRR3VzeTdZNUkxZzc3cHVPRC1za3JELU95MWxWQWZDZjB2THhSdFU5aHpxRWZMa3VsclJ5Rm43MDc2M1I3YWJOZXR6cVhPbWUtNXJxd2Rn?oc=5",
+    "src": "뉴스스토리",
+    "tm": "6시간 전"
    },
    "metrics": {
-    "r126": -0.3456,
-    "rs": 0.0435,
-    "breadth": 0.25,
-    "ext20": 0.0111,
-    "rsi14": 49.1,
-    "volRatio": 1.59,
-    "curDD": -0.4213,
-    "penalty": 1,
-    "driver": -54
+    "r126": -0.3425,
+    "rs": 0.0119,
+    "breadth": 0.125,
+    "ext20": 0.0535,
+    "rsi14": 52.5,
+    "volRatio": 1.47,
+    "curDD": -0.3985,
+    "penalty": 0,
+    "driver": -64
    }
   },
   {
@@ -303,115 +303,111 @@
    "op": "op-hold",
    "opTxt": "중립",
    "warns": [
-    "하락추세 가능 — 저가매수 아님",
-    "참고용 · 저신뢰"
+    "하락추세 가능 — 저가매수 아님"
    ],
-   "conf": 39,
+   "conf": 40,
    "confBand": "낮음",
-   "score": 22,
+   "score": 24,
    "pts": [
-    "최근 6개월 -2.9% · KOSPI 대비 +36.1%p — 지수 상회 (12개월 -20.1%)",
+    "최근 6개월 -1.7% · KOSPI 대비 +33.7%p — 지수 상회 (12개월 -20.8%)",
     "구성 4종목 중 2개 50일선 위 · 1개 3개월 상승 — 폭 38%, 참여 제한적",
-    "52주 고점 대비 -23.5% · 20일 이격 +2.2% · 변동성 지수 대비 0.7배 — 종합 +22/100 (리스크 −0)"
+    "52주 고점 대비 -24.2% · 20일 이격 +0.9% · 변동성 지수 대비 0.7배 — 종합 +24/100 (리스크 −0)"
    ],
-   "perf": 3.58,
+   "perf": -1.36,
    "lead": {
-    "name": "알테오젠",
-    "pct": 9.4
+    "name": "셀트리온",
+    "pct": 0.45
    },
    "picks": [
     {
      "name": "삼성바이오로직스",
-     "pct": 1.05
+     "pct": -2.99
     },
     {
      "name": "셀트리온",
-     "pct": 2.55
+     "pct": 0.45
     },
     {
      "name": "알테오젠",
-     "pct": 9.4
+     "pct": -1.55
     },
     {
      "name": "유한양행",
-     "pct": 1.34
+     "pct": -1.34
     }
    ],
    "cat": {
-    "ti": "\"협업中\" K바이오, 신약개발 시간절약",
-    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ra0EwRmE5aVl6bG9fTFpYVVF6UG9OUVR0WUlIOEtPUU1pQ3J1akFDWDhCeGNLdDdQdE9GZTBWc2tIcEhZRXNKMzRXbm9OSjk4bW5DYndFcFg2RGQ1OU9jUEFrZFktRG1fakHSAW9BVV95cUxQdkxjYlZIV2x6SjJRcjZnZ1BBZGNiSm81SnM0c29nNU55UWR0SnFEcmNFNWpHYjVpa2g4MGhoLWlIbndJMVZRQ3h3RDVCZzZjUEd2d3U4NFNyWFJ5M3pwRnc3VDRHcmdvTkQtS2JzdjQ?oc=5",
-    "src": "머니투데이",
-    "tm": "23시간 전"
+    "ti": "올해 K-제약·바이오 빛낸 최고 의약품·기술수출 제약사는?",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAzaGZVY25jYVhSQks4LU92blAxM05yMFFacU9QalJFdk9PeTMtRXdYaGJPUlFpQ0NIMWVSUDJ6LUNsWmY0d2lmOXkyM3QySHdra1NKRlZ4RUlJQkRmUUw5cG5PLVg5dUFBUk83cVVDdw?oc=5",
+    "src": "약업신문",
+    "tm": "13시간 전"
    },
    "metrics": {
-    "r126": -0.0286,
-    "rs": 0.3605,
+    "r126": -0.0173,
+    "rs": 0.3371,
     "breadth": 0.375,
-    "ext20": 0.0219,
-    "rsi14": 55.0,
-    "volRatio": 0.69,
-    "curDD": -0.2349,
+    "ext20": 0.0091,
+    "rsi14": 52.8,
+    "volRatio": 0.66,
+    "curDD": -0.2422,
     "penalty": 0,
-    "driver": 22
+    "driver": 24
    }
   },
   {
    "nm": "금융 · 밸류업",
    "desk": "매크로·금융 데스크",
    "thesis": "주주환원 확대와 금리 하강 국면의 자본비용 완화가 재평가 요인",
-   "op": "op-hold",
-   "opTxt": "중립",
-   "warns": [
-    "하락추세 가능 — 저가매수 아님",
-    "참고용 · 저신뢰"
-   ],
-   "conf": 33,
-   "confBand": "낮음",
-   "score": 12,
+   "op": "op-buy",
+   "opTxt": "비중확대",
+   "warns": [],
+   "conf": 53,
+   "confBand": "보통",
+   "score": 30,
    "pts": [
-    "최근 6개월 -4.2% · KOSPI 대비 +34.7%p — 지수 상회 (12개월 +9.8%)",
-    "구성 4종목 중 0개 50일선 위 · 1개 3개월 상승 — 폭 13%, 참여 제한적",
-    "52주 고점 대비 -20.2% · 20일 이격 -3.7% · 변동성 지수 대비 0.7배 — 종합 +12/100 (리스크 −0)"
+    "최근 6개월 +5.2% · KOSPI 대비 +40.6%p — 지수 상회 (12개월 +16.0%)",
+    "구성 4종목 중 1개 50일선 위 · 1개 3개월 상승 — 폭 25%, 참여 제한적",
+    "52주 고점 대비 -15.7% · 20일 이격 +2.2% · 변동성 지수 대비 0.7배 — 종합 +30/100 (리스크 −0)"
    ],
-   "perf": 0.68,
+   "perf": 2.53,
    "lead": {
-    "name": "삼성화재",
-    "pct": 2.14
+    "name": "KB금융",
+    "pct": 3.23
    },
    "picks": [
     {
      "name": "KB금융",
-     "pct": -0.21
+     "pct": 3.23
     },
     {
      "name": "신한지주",
-     "pct": -0.94
+     "pct": 2.46
     },
     {
      "name": "메리츠금융",
-     "pct": 1.71
+     "pct": 2.46
     },
     {
      "name": "삼성화재",
-     "pct": 2.14
+     "pct": 1.98
     }
    ],
    "cat": {
-    "ti": "기준금리 오르자 은행 예금금리 잇단 인상…연 4%대 상품도 등장 By 알파경제 alphabiz",
-    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OcjI2VjJoaFA3UldvTFZWTG54Qmk0Q2lrbXlVVUZjRzlscEVwZlMwcXNNQXlBd0MxQ2UzSDUwdTZlQTEzLVVGaGNRb0Z4NlpURTZJd19PUzBvRlRwbHpfc2gyTHBXd2lVS1VaeEdoaks?oc=5",
-    "src": "Investing.com 한국어",
-    "tm": "13시간 전"
+    "ti": "이재명 대통령, 한국은행 기준금리 인상에 “불가피하지만 부정적 파장 최소화 대책 적극 강구해야”",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAxOXRQamc2ZkZOVks5UENWbjBMelQxb0hhbWZYOHhzNVlPcUt4S0ZCa1Q2M3N0LW1iejUteE51bVdBOERqUS1rXy1wZEd3Zy1NR3Npblg3VHhiN0pUNTZ5enNSMA?oc=5",
+    "src": "시사뉴스",
+    "tm": "2시간 전"
    },
    "metrics": {
-    "r126": -0.0422,
-    "rs": 0.347,
-    "breadth": 0.125,
-    "ext20": -0.0367,
-    "rsi14": 41.0,
+    "r126": 0.0515,
+    "rs": 0.4059,
+    "breadth": 0.25,
+    "ext20": 0.0218,
+    "rsi14": 52.0,
     "volRatio": 0.7,
-    "curDD": -0.2016,
+    "curDD": -0.1568,
     "penalty": 0,
-    "driver": 12
+    "driver": 30
    }
   }
  ]
