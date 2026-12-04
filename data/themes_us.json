@@ -1,5 +1,5 @@
 {
- "_updated": "2026-12-03T19:14:56",
+ "_updated": "2026-12-04T12:33:56",
  "mkt": "us",
  "benchmark": "S&P 500",
  "riskOff": false,
@@ -15,53 +15,53 @@
    "warns": [
     "하락추세 가능 — 저가매수 아님"
    ],
-   "conf": 68,
+   "conf": 66,
    "confBand": "보통",
-   "score": -70,
+   "score": -66,
    "pts": [
-    "최근 6개월 -16.3% · S&P 500 대비 -13.8%p — 지수 하회 (12개월 +30.3%)",
+    "최근 6개월 -15.3% · S&P 500 대비 -13.0%p — 지수 하회 (12개월 +32.0%)",
     "구성 4종목 중 1개 50일선 위 · 1개 3개월 상승 — 폭 25%, 참여 제한적",
-    "52주 고점 대비 -24.9% · 20일 이격 +0.5% · 변동성 지수 대비 3.2배 — 종합 -70/100 (리스크 −10)"
+    "52주 고점 대비 -24.0% · 20일 이격 +1.5% · 변동성 지수 대비 3.2배 — 종합 -66/100 (리스크 −10)"
    ],
-   "perf": 1.28,
+   "perf": 2.24,
    "lead": {
     "name": "AMD",
-    "pct": 5.23
+    "pct": 7.14
    },
    "picks": [
     {
      "name": "엔비디아",
-     "pct": -1.5
+     "pct": -0.76
     },
     {
      "name": "브로드컴",
-     "pct": 0.18
+     "pct": 1.09
     },
     {
      "name": "AMD",
-     "pct": 5.23
+     "pct": 7.14
     },
     {
      "name": "TSMC",
-     "pct": 1.21
+     "pct": 1.47
     }
    ],
    "cat": {
-    "ti": "Nvidia Chip Demand Tested by Unsold Servers, Falling Rental Rates",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeWcyY0JYQkQxdmhyaUNKMGhrT0l3Zm5udTAzWHNCWWZTSUk3SUF6dE1kRG5CdUY0T2pDTkNSTUg5UHJVV2lfMGhlckQ5QlV2V3ptOHl5ZnhuR0x5SjhyZy1HUU5KaVg2em56Q0o4VEpRbllxbTZhQjJneGFxelR3cXd2Zllqem91VzNkRndNNURBc1Vhc2xJ?oc=5",
-    "src": "The Information",
-    "tm": "3일 전"
+    "ti": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS1Q2TzM0RWZ0RzFwRWl2SUpWUEgxY0k4RjVTV3JYZHFEeTFKMmdvNkxQb0hzZkZQRnNhbERial9rQXZPdXNqamExUGdHNFl5MHpCRDdEY3IzSW9GU1Z1TXI2TzdUMmE0eG9YUU1lQ1ctTkUzUmY4clNBYkFnd292NU9iWUUtV3FPR0tPc0dCOE03NGp3NVl5MHRB?oc=5",
+    "src": "Yahoo Finance",
+    "tm": "14시간 전"
    },
    "metrics": {
-    "r126": -0.1633,
-    "rs": -0.1385,
+    "r126": -0.1531,
+    "rs": -0.1296,
     "breadth": 0.25,
-    "ext20": 0.0045,
-    "rsi14": 47.9,
-    "volRatio": 3.2,
-    "curDD": -0.2487,
+    "ext20": 0.0154,
+    "rsi14": 48.9,
+    "volRatio": 3.21,
+    "curDD": -0.2399,
     "penalty": 10,
-    "driver": -60
+    "driver": -56
    }
   },
   {
@@ -70,54 +70,56 @@
    "thesis": "AI 수익화 초기 국면 — 클라우드·광고 현금흐름이 투자를 뒷받침",
    "op": "op-hold",
    "opTxt": "중립",
-   "warns": [],
-   "conf": 49,
-   "confBand": "보통",
-   "score": 7,
-   "pts": [
-    "최근 6개월 +1.7% · S&P 500 대비 +4.2%p — 지수 상회 (12개월 -2.2%)",
-    "구성 4종목 중 1개 50일선 위 · 2개 3개월 상승 — 폭 38%, 참여 제한적",
-    "52주 고점 대비 -15.4% · 20일 이격 +1.4% · 변동성 지수 대비 1.3배 — 종합 +7/100 (리스크 −0)"
+   "warns": [
+    "참고용 · 저신뢰"
    ],
-   "perf": -1.32,
+   "conf": 24,
+   "confBand": "낮음",
+   "score": -2,
+   "pts": [
+    "최근 6개월 +1.4% · S&P 500 대비 +3.7%p — 지수 상회 (12개월 -3.5%)",
+    "구성 4종목 중 0개 50일선 위 · 1개 3개월 상승 — 폭 13%, 참여 제한적",
+    "52주 고점 대비 -15.5% · 20일 이격 +1.2% · 변동성 지수 대비 1.3배 — 종합 -2/100 (리스크 −0)"
+   ],
+   "perf": -1.5,
    "lead": {
     "name": "알파벳",
-    "pct": -0.32
+    "pct": 0.03
    },
    "picks": [
     {
      "name": "마이크로소프트",
-     "pct": -1.88
+     "pct": -1.98
     },
     {
      "name": "알파벳",
-     "pct": -0.32
+     "pct": 0.03
     },
     {
      "name": "메타",
-     "pct": -2.66
+     "pct": -2.91
     },
     {
      "name": "팔란티어",
-     "pct": -0.43
+     "pct": -1.13
     }
    ],
    "cat": {
     "ti": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVHpndU14bEtqdzI4aEhMSmp0bkxHT0tneWgtZXZxSUNhR1pPNEJuZnJEN2d4VWpBS1JsWEYtc3hhMnlYejEwUVFWZU9ka1dJME9DV2pHMmFnZmVUdW5wazBocGtoSGxGeFpfcWstLW91cHdjQ3VSdUs1Sk9xLXg3UERCc3ZNbExBOVZFSDhaTkh6UWl4N3NPUVFTNzhsQ1FzczJFbm5vcDZxZw?oc=5",
     "src": "NVIDIA Developer",
-    "tm": "1시간 전"
+    "tm": "18시간 전"
    },
    "metrics": {
-    "r126": 0.0169,
-    "rs": 0.0418,
-    "breadth": 0.375,
-    "ext20": 0.0138,
-    "rsi14": 48.5,
+    "r126": 0.0139,
+    "rs": 0.0374,
+    "breadth": 0.125,
+    "ext20": 0.0119,
+    "rsi14": 48.1,
     "volRatio": 1.3,
-    "curDD": -0.1537,
+    "curDD": -0.1553,
     "penalty": 0,
-    "driver": 7
+    "driver": -2
    }
   },
   {
@@ -131,51 +133,51 @@
    ],
    "conf": 81,
    "confBand": "높음",
-   "score": -75,
+   "score": -81,
    "pts": [
-    "최근 6개월 -11.8% · S&P 500 대비 -9.3%p — 지수 하회 (12개월 -11.1%)",
-    "구성 4종목 중 2개 50일선 위 · 0개 3개월 상승 — 폭 25%, 참여 제한적",
-    "52주 고점 대비 -24.3% · 20일 이격 +7.3% · 변동성 지수 대비 2.1배 — 종합 -75/100 (리스크 −6)"
+    "최근 6개월 -12.5% · S&P 500 대비 -10.2%p — 지수 하회 (12개월 -14.5%)",
+    "구성 4종목 중 1개 50일선 위 · 0개 3개월 상승 — 폭 13%, 참여 제한적",
+    "52주 고점 대비 -24.9% · 20일 이격 +6.4% · 변동성 지수 대비 2.1배 — 종합 -81/100 (리스크 −6)"
    ],
-   "perf": 1.89,
+   "perf": 1.1,
    "lead": {
     "name": "GE버노바",
-    "pct": 3.94
+    "pct": 2.7
    },
    "picks": [
     {
      "name": "GE버노바",
-     "pct": 3.94
+     "pct": 2.7
     },
     {
      "name": "비스트라",
-     "pct": 0.53
+     "pct": -0.31
     },
     {
      "name": "콘스텔레이션",
-     "pct": 1.64
+     "pct": 0.9
     },
     {
      "name": "NRG에너지",
-     "pct": 1.45
+     "pct": 1.1
     }
    ],
    "cat": {
     "ti": "Vistra, Diamondback Energy, and Helix Digital Infrastructure Announce Partnership and Multi-Technology Power Agreement for a Data Center Campus in West Texas",
     "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxORlFWYVVreF9ndU01OFM1RDh1enpzQWNXR05vS2pKcnZJVFQ2SEhFcTFoRzlmOW51b3pYVHk0MWJoU2M4eUFlMkcwa2R0SWp6dE5acnZxTVdELXlEUmxFVENMc2lBcnlGZXdocHRoVl9pcmxJT1MwaVJya3hiYlNyYzlSZFI4a0JNUHUyWFN4OGkwc0ZSUEYtUlBRWUk2aUVqc3IxOHg5Y2xCUzk0VzBvcTA4R2lfbHJtNzFnSENxaWJuWGZwcENKeVFqaW1WdDY0eWw5dGdNVEJ0eUhPZzEySGtOSTNGQ1BoTTNIcUNWd0tqVHk2SWRMZ2haMnBoOFZSek1US2FVeEZkN21VaXJES1BhT0lhVTNJVVpYR2xVckxyOUJMOGU0?oc=5",
     "src": "Vistra Corp. Investor Relations",
-    "tm": "1일 전"
+    "tm": "2일 전"
    },
    "metrics": {
-    "r126": -0.1177,
-    "rs": -0.0928,
-    "breadth": 0.25,
-    "ext20": 0.0725,
-    "rsi14": 55.8,
+    "r126": -0.1254,
+    "rs": -0.1019,
+    "breadth": 0.125,
+    "ext20": 0.0636,
+    "rsi14": 54.9,
     "volRatio": 2.07,
-    "curDD": -0.2426,
+    "curDD": -0.2492,
     "penalty": 6,
-    "driver": -69
+    "driver": -75
    }
   },
   {
@@ -187,51 +189,51 @@
    "warns": [],
    "conf": 80,
    "confBand": "높음",
-   "score": 65,
+   "score": 64,
    "pts": [
-    "최근 6개월 +13.2% · S&P 500 대비 +15.7%p — 지수 상회 (12개월 +19.5%)",
+    "최근 6개월 +12.9% · S&P 500 대비 +15.3%p — 지수 상회 (12개월 +18.3%)",
     "구성 4종목 중 4개 50일선 위 · 4개 3개월 상승 — 폭 100%, 참여 광범위",
-    "52주 고점 대비 -8.8% · 20일 이격 +5.0% · 변동성 지수 대비 0.7배 — 종합 +65/100 (리스크 −0)"
+    "52주 고점 대비 -9.1% · 20일 이격 +4.8% · 변동성 지수 대비 0.7배 — 종합 +64/100 (리스크 −0)"
    ],
-   "perf": 1.97,
+   "perf": 1.76,
    "lead": {
     "name": "노스롭그루먼",
-    "pct": 3.68
+    "pct": 3.54
    },
    "picks": [
     {
      "name": "RTX",
-     "pct": 0.91
+     "pct": 0.85
     },
     {
      "name": "록히드마틴",
-     "pct": 2.37
+     "pct": 1.92
     },
     {
      "name": "노스롭그루먼",
-     "pct": 3.68
+     "pct": 3.54
     },
     {
      "name": "제너럴다이내믹스",
-     "pct": 0.94
+     "pct": 0.72
     }
    ],
    "cat": {
-    "ti": "EXCLUSIVE: Japan warns arms suppliers of deep cuts to expected orders due to budget squeeze, sources say",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVHpSM2d5bFdOQ0pfSU9rT3FuUjU3RmQ4aGxYTENXOC1Yak5CVUZfNndFOHdBRWxUb0p0OWpTd3l3OXVQZ2MzdEZPZ3hMbElJTlhhS3AzNXBfTk1nOUpfZHVWZjhnX3hFdVJRYWhUcTI2Q3hyVEltTTlON2FSeWNXQk12RTZZdFZGMm91WFV6SER0aXFweWNNUmQyZ0gyd3prcmVvNTBuXzJyTlNNbTZ1blpCc2FVNVRmd0hDeXBwOXJqajQ2d2J6cEQzNV8yRXdaeXJMc2d1aw?oc=5",
-    "src": "Reuters",
-    "tm": "21일 전"
+    "ti": "Germany Orders Emergency Air Defense Deliveries to Ukraine After Russian Strike Damages Kyiv Embassy",
+    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1NV3VXNTFzQW1WS1gxaXpmYkVKVEhYWk9CYV92VmU0bzNJM2RPaGZRUmRrU0dic1pILVpUTFZ6bXRENmtzeXpEbEZHaw?oc=5",
+    "src": "Kyiv Post",
+    "tm": "11시간 전"
    },
    "metrics": {
-    "r126": 0.132,
-    "rs": 0.1568,
+    "r126": 0.1294,
+    "rs": 0.1529,
     "breadth": 1.0,
-    "ext20": 0.0503,
-    "rsi14": 65.6,
-    "volRatio": 0.75,
-    "curDD": -0.0881,
+    "ext20": 0.0481,
+    "rsi14": 65.1,
+    "volRatio": 0.74,
+    "curDD": -0.0906,
     "penalty": 0,
-    "driver": 65
+    "driver": 64
    }
   },
   {
@@ -245,47 +247,47 @@
    "confBand": "높음",
    "score": 65,
    "pts": [
-    "최근 6개월 +8.9% · S&P 500 대비 +11.3%p — 지수 상회 (12개월 +13.0%)",
+    "최근 6개월 +9.1% · S&P 500 대비 +11.4%p — 지수 상회 (12개월 +14.4%)",
     "구성 4종목 중 3개 50일선 위 · 2개 3개월 상승 — 폭 63%, 참여 광범위",
-    "52주 고점 대비 -4.9% · 20일 이격 -0.9% · 변동성 지수 대비 0.9배 — 종합 +65/100 (리스크 −0)"
+    "52주 고점 대비 -4.7% · 20일 이격 -0.7% · 변동성 지수 대비 0.9배 — 종합 +65/100 (리스크 −0)"
    ],
-   "perf": -0.07,
+   "perf": 0.08,
    "lead": {
-    "name": "노보노디스크",
-    "pct": 1.24
+    "name": "유나이티드헬스",
+    "pct": 1.04
    },
    "picks": [
     {
      "name": "일라이릴리",
-     "pct": -1.76
+     "pct": -1.39
     },
     {
      "name": "노보노디스크",
-     "pct": 1.24
+     "pct": 0.9
     },
     {
      "name": "유나이티드헬스",
-     "pct": 0.68
+     "pct": 1.04
     },
     {
      "name": "애브비",
-     "pct": -0.42
+     "pct": -0.21
     }
    ],
    "cat": {
-    "ti": "Eli Lilly spends obesity windfall on $34bn dealmaking spree",
-    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNemJnZ2x2OWpLZmlSSGFmWnlGaTJCZlJJZHVWX3YxLU9xME1Iekt3UVRyUXoyeGZZd3p0a0ZTT0RaM1o5dHpKZUc5SkxnNEdUZkFiNnRnR21GM1h6YnVHSDdJSmtiMGpFeXRJZEhvLXNTYnlYeUlHSGpMMktMbzVpSVlSeDY?oc=5",
-    "src": "Financial Times",
-    "tm": "4일 전"
+    "ti": "Arrowhead details updated data for RNAi obesity drug",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNV9vTG03X2h5UkZxUzBSNUNnc2h4VkcxeHVVR25wLWY3bGFXbXVueGM4ZDRweGRPVHc0M1VwT2pEODg0amhDbzY5MVpHT2lUMUVtQ0VoYW93S0ZFNVdXZlIwclZ6SVhpZG1GMWtWSnpfWTZRcTc0d2M1c2UwdFVWcUxNakFGRUVHQ2Jybg?oc=5",
+    "src": "BioPharma Dive",
+    "tm": "20시간 전"
    },
    "metrics": {
-    "r126": 0.0886,
-    "rs": 0.1134,
+    "r126": 0.091,
+    "rs": 0.1145,
     "breadth": 0.625,
-    "ext20": -0.0088,
-    "rsi14": 50.0,
-    "volRatio": 0.91,
-    "curDD": -0.0489,
+    "ext20": -0.0071,
+    "rsi14": 50.6,
+    "volRatio": 0.92,
+    "curDD": -0.0474,
     "penalty": 0,
     "driver": 65
    }
@@ -301,51 +303,51 @@
    ],
    "conf": 81,
    "confBand": "높음",
-   "score": -84,
+   "score": -85,
    "pts": [
-    "최근 6개월 -13.9% · S&P 500 대비 -11.4%p — 지수 하회 (12개월 -1.9%)",
+    "최근 6개월 -14.2% · S&P 500 대비 -11.9%p — 지수 하회 (12개월 -2.7%)",
     "구성 4종목 중 0개 50일선 위 · 0개 3개월 상승 — 폭 0%, 참여 제한적",
-    "52주 고점 대비 -20.6% · 20일 이격 -2.4% · 변동성 지수 대비 1.1배 — 종합 -84/100 (리스크 −0)"
+    "52주 고점 대비 -20.9% · 20일 이격 -2.7% · 변동성 지수 대비 1.1배 — 종합 -85/100 (리스크 −0)"
    ],
-   "perf": -0.81,
+   "perf": -1.12,
    "lead": {
     "name": "골드만삭스",
-    "pct": -0.35
+    "pct": -0.52
    },
    "picks": [
     {
      "name": "JP모건",
-     "pct": -1.0
+     "pct": -1.29
     },
     {
      "name": "골드만삭스",
-     "pct": -0.35
+     "pct": -0.52
     },
     {
      "name": "뱅크오브아메리카",
-     "pct": -1.54
+     "pct": -2.08
     },
     {
      "name": "모건스탠리",
-     "pct": -0.37
+     "pct": -0.61
     }
    ],
    "cat": {
-    "ti": "TSX futures edge lower as investors weigh fresh bank earnings",
-    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYzlMUEVHNGhoeHlfOF9NQ1ByVE5NTm15RG9JNkJxMlVFRTFYOUR3U0ZFVVRIaktsaXdLV213TDNySU42Sl9YYjNBTE11UlFNRTU1UXoyc3U0Vkx6OE1aUWFnT2oweHRBM1Y4THVRWDRYaG5vZGxmb2FNV1hHc1FjVVdEM2hrVlNyM1ZIV0JjRXZGTHBoMF9BYmd5LWlPaVhGOEhhbGZzNENXS3F1Q0E?oc=5",
-    "src": "Reuters",
-    "tm": "7시간 전"
+    "ti": "Bank earnings this week could offer clues to impact of Fed's rate hike",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWWpzbkVXZnBpc3Y4YWhNWlJxdTN5TWw0SE5KSWRxOWJJVnhnQllEaVhud1lSYlhLLURXdXMxOWhlZlRGdWV6akctM19GcjNCMmpaVXNYYmwwYl85VmFvRDE5N1V6YkVLZGJDUmZSUUhRS1B6dXZJNFEzYXlVeVVDNEt3b2xuT3NURm41UDJ2UXhLVjdxakFCMVBIbDVobzNNaTY1Y0I0RQ?oc=5",
+    "src": "Marketplace.org",
+    "tm": "53일 전"
    },
    "metrics": {
-    "r126": -0.1392,
-    "rs": -0.1143,
+    "r126": -0.1421,
+    "rs": -0.1186,
     "breadth": 0.0,
-    "ext20": -0.0238,
-    "rsi14": 42.2,
-    "volRatio": 1.06,
-    "curDD": -0.2059,
+    "ext20": -0.0267,
+    "rsi14": 41.6,
+    "volRatio": 1.07,
+    "curDD": -0.2086,
     "penalty": 0,
-    "driver": -84
+    "driver": -85
    }
   },
   {
@@ -355,53 +357,53 @@
    "op": "op-hold",
    "opTxt": "중립",
    "warns": [],
-   "conf": 55,
+   "conf": 48,
    "confBand": "보통",
-   "score": 20,
+   "score": 10,
    "pts": [
-    "최근 6개월 +4.2% · S&P 500 대비 +6.7%p — 지수 상회 (12개월 +40.1%)",
-    "구성 4종목 중 1개 50일선 위 · 3개 3개월 상승 — 폭 50%, 참여 보통",
-    "52주 고점 대비 -10.4% · 20일 이격 +0.2% · 변동성 지수 대비 0.7배 — 종합 +20/100 (리스크 −0)"
+    "최근 6개월 +3.8% · S&P 500 대비 +6.1%p — 지수 상회 (12개월 +38.5%)",
+    "구성 4종목 중 0개 50일선 위 · 2개 3개월 상승 — 폭 25%, 참여 제한적",
+    "52주 고점 대비 -10.8% · 20일 이격 -0.2% · 변동성 지수 대비 0.7배 — 종합 +10/100 (리스크 −0)"
    ],
-   "perf": -1.15,
+   "perf": -1.59,
    "lead": {
     "name": "엑슨모빌",
-    "pct": -0.33
+    "pct": -1.04
    },
    "picks": [
     {
      "name": "엑슨모빌",
-     "pct": -0.33
+     "pct": -1.04
     },
     {
      "name": "셰브론",
-     "pct": -0.88
+     "pct": -1.55
     },
     {
      "name": "코노코필립스",
-     "pct": -1.73
+     "pct": -2.25
     },
     {
      "name": "SLB",
-     "pct": -1.64
+     "pct": -1.52
     }
    ],
    "cat": {
-    "ti": "Current price of oil as of December 3, 2026",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGN2M3TkZLQ0RXdUk2NTlIS2JhUnJTU25yMG41dDM3bjB0a212TnJrYmdpeS1QVWhpaXk0d2RITzNNRng4YXNpdmU1LTVfbmQzYkNGS3hENXFNQ1lxUDgzWDFB?oc=5",
+    "ti": "Current price of oil as of December 4, 2026",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA4aHg3RkFhVWRzQ0JBWHByeDhILWFyLW9hc2c5RzNfNTliRGVTbXIya0xISTJhdDVPemhDNlpBUk1NNWRaZFZRd3lSRFJuNjhxVElIcWlKOGdZT3dkeVJwakdR?oc=5",
     "src": "Fortune",
-    "tm": "7시간 전"
+    "tm": "1시간 전"
    },
    "metrics": {
-    "r126": 0.0421,
-    "rs": 0.0669,
-    "breadth": 0.5,
-    "ext20": 0.0024,
-    "rsi14": 47.6,
-    "volRatio": 0.7,
-    "curDD": -0.1038,
+    "r126": 0.0377,
+    "rs": 0.0612,
+    "breadth": 0.25,
+    "ext20": -0.002,
+    "rsi14": 46.3,
+    "volRatio": 0.71,
+    "curDD": -0.1081,
     "penalty": 0,
-    "driver": 20
+    "driver": 10
    }
   }
  ]
