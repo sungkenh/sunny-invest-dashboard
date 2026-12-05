@@ -1,80 +1,80 @@
 {
- "_updated": "2026-12-05T15:02:51+00:00",
+ "_updated": "2026-12-05T23:44:34+00:00",
  "today": "2026-12-06",
  "window": {
   "from": "2026-11-29",
   "to": "2027-01-05"
  },
- "count": 134,
+ "count": 135,
  "events": [
   {
-   "date": "2026-11-30",
-   "time": "08:00",
-   "et": "18:00",
-   "mk": "kr",
+   "date": "2026-11-29",
+   "time": "23:45",
+   "et": "09:45",
+   "mk": "us",
    "type": "econ",
-   "title": "소매판매",
-   "title_en": "Retail Sales",
-   "importance": 3,
-   "forecast": "",
-   "previous": "3.5%",
-   "actual": "-4.2%",
-   "category": "지표",
-   "articles": [
-    {
-     "t": "미국 10월 소매판매 0.2%↑...\"물가 상승에 소비 약화 징후\"",
-     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zX3NLQjJ1Wml3UXhFZl9UbXpsUjdINlprU2QzRElYWUthcV9RSlc4UzlfWVpjc18xYkJuMjJMdzNNSkp4M1BVYWFudEZGbVpTVkdBM3cxV2c0M0wzZ2c?oc=5",
-     "s": "YTN",
-     "d": "2026-11-18"
-    },
-    {
-     "t": "10월 상품 소비 6년3개월 만에 최대 폭 감소",
-     "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UeWhJNTlsSFNNaGhuTk5QZFJlMUdLbWprblhqUU5fdHhuT1p4eFc3ZXNJUS1pM3BEWUowMWN4a0cxNEZsYU1aeGhybHcxSUZFMFZjZGNjbXZQRnFBMUpzdm5ablNjaVM2a3dzWtIBcEFVX3lxTE1JbXVKQl9KdEpINDA0dndpMmotUjZPWDEtN1dtWTZnMkEwdDVmUlVPNGphOFRDMnZRdC1mSGNpNVBfcEV3UXFfSHB0SjlGbUljUXg2Z1F6LURoc1Mycm9fNUtaM255by0xRFBUSFJqU1U?oc=5",
-     "s": "데이터솜",
-     "d": "2026-11-30"
-    }
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "time": "08:00",
-   "et": "18:00",
-   "mk": "kr",
-   "type": "econ",
-   "title": "산업생산",
-   "title_en": "Industrial Production",
+   "title": "시카고 PMI",
+   "title_en": "Chicago PMI",
    "importance": 2,
-   "forecast": "14.1%",
-   "previous": "1.2%",
-   "actual": "16.1%",
+   "forecast": "54.2",
+   "previous": "55.3",
+   "actual": "57.4",
    "category": "지표"
   },
   {
    "date": "2026-11-30",
-   "time": "08:00",
-   "et": "18:00",
+   "time": "09:00",
+   "et": "19:00",
    "mk": "kr",
    "type": "econ",
-   "title": "산업생산",
-   "title_en": "Industrial Production",
+   "title": "무역수지",
+   "title_en": "Trade Balance",
    "importance": 2,
-   "forecast": "0.1%",
-   "previous": "9.0%",
-   "actual": "-3.6%",
+   "forecast": "48.03B",
+   "previous": "42.65B",
+   "actual": "48.61B",
    "category": "지표"
   },
   {
    "date": "2026-11-30",
-   "time": "08:00",
-   "et": "18:00",
+   "time": "09:00",
+   "et": "19:00",
    "mk": "kr",
    "type": "econ",
-   "title": "Service Sector Output",
-   "title_en": "Service Sector Output",
+   "title": "수출(전년比)",
+   "title_en": "Exports",
    "importance": 1,
+   "forecast": "96.8%",
+   "previous": "93.9%",
+   "actual": "100.2%",
+   "category": "지표"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "09:00",
+   "et": "19:00",
+   "mk": "kr",
+   "type": "econ",
+   "title": "수입(전년比)",
+   "title_en": "Imports",
+   "importance": 1,
+   "forecast": "38.9%",
+   "previous": "36.0%",
+   "actual": "42.4%",
+   "category": "지표"
+  },
+  {
+   "date": "2026-11-30",
+   "time": "09:30",
+   "et": "19:30",
+   "mk": "kr",
+   "type": "econ",
+   "title": "한국 제조업 PMI(S&P)",
+   "title_en": "S&P Global South Korea Manufacturing PMI",
+   "importance": 2,
    "forecast": "",
-   "previous": "0.8%",
-   "actual": "-1.6%",
+   "previous": "51.3",
+   "actual": "52.4",
    "category": "지표"
   },
   {
@@ -159,7 +159,21 @@
    "forecast": "",
    "previous": "51.3",
    "actual": "52.4",
-   "category": "지표"
+   "category": "지표",
+   "articles": [
+    {
+     "t": "한국 PMI",
+     "u": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vcHJnQS0zdHprSDBYODl0cDRISnVKTy01VTFWU2d5ZGhoRkdBeUNFckpLcnJ1X3poV3ZicFhlVFh3eWxuRVlv?oc=5",
+     "s": "브런치",
+     "d": "2026-11-27"
+    },
+    {
+     "t": "美 제조업 경기 11개월 연속 확장…고용지수 4년여만에 최고",
+     "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ZLUZ2X2JiREJDMHlBU3dmb1l6T0JTSjFiRE1XTmJfUUszRlA2ekFiSE9VWkkxOF85MTY5a2VlOVhIVi04TlY4dlo5SzBhcERJcnNrOVpB?oc=5",
+     "s": "미주한국일보",
+     "d": "2026-12-01"
+    }
+   ]
   },
   {
    "date": "2026-12-01",
@@ -193,15 +207,15 @@
    "importance": 3,
    "articles": [
     {
-     "t": "Marvell Technology Inc (MRVL) 주식 움직였습니다 상승 7.36%에 11월27일: 변동 원인",
-     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVHhwTUExOXlWOUJHSkNlSjZRY2UwWnJZQkxqR3VPb1lxeFdObFZMemlDU1Y0WU0xdGJWLWQ3Z1IxdFA2OVJybkRkQmlXaG5sTVg4Mmhnemhqbl9nTGljRDNTNTM1Q1doUXgyX1hhMFAteWlZRFpmc3h6dGgwZlJuQlNaOHJZbE5EU2JKZE1hUQ?oc=5",
-     "s": "TradingKey",
-     "d": "2026-11-27"
-    },
-    {
      "t": "황, 미 의회 의원들과 회동…마벨 테크놀로지 실적 발표 앞두고 시장 주목",
      "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5ENzlueG9jQ3FNVllpMlVERkJtdXZFTklsS21DNFh5LURUNWZIR1dHX05FdW4xRWhQUC16N0JFcm9UdkFnMVg5OXlwbURPY0RPSWstSWlwdmVFUTh5ZG9vV3U1eUxLZTBwQWc?oc=5",
      "s": "Investing.com 한국어",
+     "d": "2026-12-01"
+    },
+    {
+     "t": "마벨테크놀로지, 실적 발표 전날 목표가 34.7% 낮춰[마켓무버]",
+     "u": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HLWdtN2tBdUh2d1o0VE05RUp2QlJ2ZTVob25VRF9VM1pZMHhxNi0xR0xjVUxiM2xtcTBYSFZ5dFdFZU80Nk9VanY3LWN0QmxWcXfSAVNBVV95cUxQN1IxUVhwcmJ6QVlqOWUzZ2hTQWVQZHVfRFV3Mnhpc2dONG1JUjZWbjRWWE1qb3VocVhXeW1xZlQzbWJlXzh5amE5TjBvbTN5cURZUQ?oc=5",
+     "s": "서울경제",
      "d": "2026-12-01"
     }
    ]
@@ -300,16 +314,16 @@
    "category": "지표",
    "articles": [
     {
-     "t": "美 10월 구인 774만건…2년 5개월 만에 최대",
-     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsVjJBV0w2Vk5fX25LeGY2aGQtdEdFdUlGblFKcDlLbHczZG4yTWJoSDJWbmVVVzZ0MEpTMGsxU09RY0RiUnl6Q3Biak5KTExlem5MS0FzcGNqZlHSAWBBVV95cUxQc1UxTWhmSXh3dUZtZDhpTG96ZXpoMEQtR0g5U2lGRU9kZ0dtcnZBZC1XOE15ZmF6Y0g5aFhtQzIzbmtHZWJKcnVUT3NVeElFdmx1cjE4UEo0TFhLaVFuUlU?oc=5",
-     "s": "연합뉴스",
-     "d": "2026-12-01"
+     "t": "다음주 한국·미국 증시 주요 일정｜미국 고용보고서·한국 CPI·마벨·크레도 AI 반도체 실적 주목",
+     "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BR3otZ3llZEtDcTRyQlkzTWJIRE81bi01aTJTcUY0dVY5N2o4X0IxcDlYWWZWOVlEcWlucWZFSWh0aERHOWJsRTNlN0ZOQTdfb195bDhqWUFqdzZaclA1SU1CVUlaQjlKcU9mNWk4R0pXREx5RjdUMk5vYi1UZw?oc=5",
+     "s": "네이버 프리미엄콘텐츠",
+     "d": "2026-11-27"
     },
     {
-     "t": "미국 10월 JOLTS 구인·채용·해고 모션 그래프",
-     "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10bVl1bHlaYThrX1l1b2V2b29CbEdvcTNkS25nWjl1ZDQyV2dRQ1B2TXpvdWgwSEdOYkMzbmY3MjdmTWNMemNFZGVGa2Y5THdZQ0ZYb21XU2ZMOEpabHBuSnEtQk1MdTBVNlBVb2w2VHV2TWRpbTV6dGN3?oc=5",
-     "s": "www.famtimes.co.kr",
-     "d": "2026-12-03"
+     "t": "미국 10월 구인 774만 건 2년 5개월 만에 최대…ISM 제조업 55.4로 11개월 연속 확장",
+     "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xNDJDWTRycl9rWGpCTUVSYkVHS3NHMU1LSTNhSXJCUERvck14elhWR3loUkdobE5JMVEtZmNiLWJEdk1pLThicERQdjlBcXNpekxFMklkd3p2UmlXR1Q2d3VNQ0h2SVNiSUVF?oc=5",
+     "s": "ISSUE ON (이슈온)",
+     "d": "2026-12-04"
     }
    ]
   },
@@ -325,7 +339,21 @@
    "forecast": "2.9%",
    "previous": "2.8%",
    "actual": "2.7%",
-   "category": "지표"
+   "category": "지표",
+   "articles": [
+    {
+     "t": "오늘의 용어: 소비자물가지수(CPI)",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM09aUERGSVo1MERtZWV1MzlfNURONGNBRDZrNHZXWGJkSlUteXh4Zk96WXN6eGRFXzhJa0pfUnJ4TWtRSk40ZGdIZThLLXA3WV84TVZ3bnI3U2JLUXQ5RTdOM0ZQdUU4N3NmWUQ4RTBKMHBydFRlbklmR2tXemtKSzNqdkZWTlB2N1ZtVTJFWUpTQVRCTGZMZmRXcw?oc=5",
+     "s": "네이버 프리미엄콘텐츠",
+     "d": "2026-11-19"
+    },
+    {
+     "t": "소비자물가지수(CPI)란? 2026년 읽는 법",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNzlPRl9FS0V6VjBHTEJxVzQ2a284RzQyTklrVmVzeFpOUGxaQ0FnSnVjTFg4NUtjaTZMWEdZN1BQRHB2WUxkREl1QU50UUdjRy1RQzNESWhvbXJQcDZFTUJzVlJLbTdYaFFmYVFuakpaZ1IyU1FQYzUwdUI1VDlRRnJrVTNVaTc1OFZ1OUppOEtuWF9wNi0zcHdpMA?oc=5",
+     "s": "Mitrade",
+     "d": "2026-11-19"
+    }
+   ]
   },
   {
    "date": "2026-12-02",
@@ -339,7 +367,21 @@
    "forecast": "-0.2%",
    "previous": "0.2%",
    "actual": "-0.3%",
-   "category": "지표"
+   "category": "지표",
+   "articles": [
+    {
+     "t": "오늘의 용어: 소비자물가지수(CPI)",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM09aUERGSVo1MERtZWV1MzlfNURONGNBRDZrNHZXWGJkSlUteXh4Zk96WXN6eGRFXzhJa0pfUnJ4TWtRSk40ZGdIZThLLXA3WV84TVZ3bnI3U2JLUXQ5RTdOM0ZQdUU4N3NmWUQ4RTBKMHBydFRlbklmR2tXemtKSzNqdkZWTlB2N1ZtVTJFWUpTQVRCTGZMZmRXcw?oc=5",
+     "s": "네이버 프리미엄콘텐츠",
+     "d": "2026-11-19"
+    },
+    {
+     "t": "소비자물가지수(CPI)란? 2026년 읽는 법",
+     "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNzlPRl9FS0V6VjBHTEJxVzQ2a284RzQyTklrVmVzeFpOUGxaQ0FnSnVjTFg4NUtjaTZMWEdZN1BQRHB2WUxkREl1QU50UUdjRy1RQzNESWhvbXJQcDZFTUJzVlJLbTdYaFFmYVFuakpaZ1IyU1FQYzUwdUI1VDlRRnJrVTNVaTc1OFZ1OUppOEtuWF9wNi0zcHdpMA?oc=5",
+     "s": "Mitrade",
+     "d": "2026-11-19"
+    }
+   ]
   },
   {
    "date": "2026-12-02",
@@ -387,16 +429,16 @@
    "importance": 3,
    "articles": [
     {
+     "t": "세일즈포스, 깜짝 실적인데 부진한 전망…시간외 10% 급락",
+     "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVkVGcWhUM1RDdWh3SUl3bUdlOWZkaEZaWUhRQTRXbjZaRnVYclF5dElVYXVxNE5GZzVKM0N4NkRuXzVJVHFlU1dESnkzX0VzTEtYVlRhYnMxTC05WjVrMzJFMjFtRkNQNk5GaFlTWXZsMlZHNkZUU1ZHdDlRZnNJSw?oc=5",
+     "s": "이데일리",
+     "d": "2026-12-02"
+    },
+    {
      "t": "세일즈포스 실적은 예상 위, 주가는 시간외 −10%… AI가 소프트웨어 일감을 갉아먹나, 서학개미 제 판정",
      "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMG9lTkg4US1pcGdfT3VrZTQ4a0VmRjBsdERmTVZBYy1BdUdROERLdlJZQV8tNGFHdUtuQ2xIU2dMR05HTDZaUUVIQmpJOGw1WThoMGdMNm4waEp4YlBqVk05T3hUdmZvMTNmakxMdF9fS1F1UmNsZC1oM0N1bXYwRWdPbmxMNGJYT3lHMWVSUm5wbVFJ?oc=5",
      "s": "네이버 프리미엄콘텐츠",
      "d": "2026-12-03"
-    },
-    {
-     "t": "세일즈포스, 실적 전망 실망에 시간외 10% 급락…챗GPT 연동 서비스 공개",
-     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE51OXRXay1TRG1haUhIUnVKZnpvOGdjRm90WGZBSnQxY19wNU5velpHbGxLUk04a3lvbGtKckpmWkJBVVhBLXUxQzlScE5DQ3dxbnk3OFlhX09IS2hFRllWa0xRLUlFOUU?oc=5",
-     "s": "뉴스1",
-     "d": "2026-12-02"
     }
    ]
   },
@@ -443,16 +485,16 @@
    "category": "지표",
    "articles": [
     {
-     "t": "美 기업 11월 감원계획 전월비 71% 증가…전년비 6% 증가",
-     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90eXRMMDB1VjNiSXpTdVdkemt5MERsOWQ0OUNRMlJ6NnpPMWRGc2lHZGVEb2RVT01FYmVSN3ZaMENNTVprYmZYRlZyblRiUmo5VHptems3ODgybDdJU0MyMUdzNXVrMkR0d1k4NTVvN0w?oc=5",
+     "t": "美 기업 11월 감원계획 전월비 71% 증가…전년비 6% 증가 |",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ua045TXhhZ2ZtMVNPN3R0dC0wSnZ2ZXVJdFNrSjBtSTFTa3k4TWhkdWIwNnlQU3o0NDRtWnMxbHFncWdhNWVtWmwxVGhqbVJONDlXamtJQnQ1REoyN3RhOFVvN3hBeHRBTnh1NW50TjNXRzFM?oc=5",
      "s": "연합인포맥스",
      "d": "2026-12-03"
     },
     {
-     "t": "[빅테크칼럼] 2026년 테크기업, ‘AI 해고’ 20만6000명 돌파…빅테크 해고 숫자의 진실과 이면",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96aUQ1d25qci1fYnFCSm9DWmphdFVEMXhSTmxaWVpRWWtyTDJKSUtNSzNaM2pWRVdhZFZnenFCd0ZnOGItYUowY0FxenYzZTVmbV9wdklzRlpfU3hqRTlxVA?oc=5",
-     "s": "뉴스스페이스",
-     "d": "2026-11-16"
+     "t": "미 기업 11월 감원 7만5321명, 4년 만에 최대｜Global Money Club",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lSVlFZXMzcWdaY0liS3VoRS1mU2dtcDQ5bmFfZEhYRFlYYzlab3dzYUhCQmxSZlU2cWNwQ3VTV3ZCUFpEaGFsZmtQeVhOaS14cllDeXZLVDQ0NFE?oc=5",
+     "s": "중앙일보",
+     "d": "2026-12-03"
     }
    ]
   },
@@ -471,16 +513,16 @@
    "category": "지표",
    "articles": [
     {
-     "t": "美 기업 11월 감원계획 전월비 71% 증가…전년비 6% 증가",
-     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90eXRMMDB1VjNiSXpTdVdkemt5MERsOWQ0OUNRMlJ6NnpPMWRGc2lHZGVEb2RVT01FYmVSN3ZaMENNTVprYmZYRlZyblRiUmo5VHptems3ODgybDdJU0MyMUdzNXVrMkR0d1k4NTVvN0w?oc=5",
+     "t": "美 기업 11월 감원계획 전월비 71% 증가…전년비 6% 증가 |",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ua045TXhhZ2ZtMVNPN3R0dC0wSnZ2ZXVJdFNrSjBtSTFTa3k4TWhkdWIwNnlQU3o0NDRtWnMxbHFncWdhNWVtWmwxVGhqbVJONDlXamtJQnQ1REoyN3RhOFVvN3hBeHRBTnh1NW50TjNXRzFM?oc=5",
      "s": "연합인포맥스",
      "d": "2026-12-03"
     },
     {
-     "t": "[빅테크칼럼] 2026년 테크기업, ‘AI 해고’ 20만6000명 돌파…빅테크 해고 숫자의 진실과 이면",
-     "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE96aUQ1d25qci1fYnFCSm9DWmphdFVEMXhSTmxaWVpRWWtyTDJKSUtNSzNaM2pWRVdhZFZnenFCd0ZnOGItYUowY0FxenYzZTVmbV9wdklzRlpfU3hqRTlxVA?oc=5",
-     "s": "뉴스스페이스",
-     "d": "2026-11-16"
+     "t": "미 기업 11월 감원 7만5321명, 4년 만에 최대｜Global Money Club",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lSVlFZXMzcWdaY0liS3VoRS1mU2dtcDQ5bmFfZEhYRFlYYzlab3dzYUhCQmxSZlU2cWNwQ3VTV3ZCUFpEaGFsZmtQeVhOaS14cllDeXZLVDQ0NFE?oc=5",
+     "s": "중앙일보",
+     "d": "2026-12-03"
     }
    ]
   },
@@ -496,7 +538,21 @@
    "forecast": "1,720K",
    "previous": "1,686K",
    "actual": "1,730K",
-   "category": "지표"
+   "category": "지표",
+   "articles": [
+    {
+     "t": "미국 주간 신규 실업 청구 20만 3천 건...고용 안정세 지속",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1McU5kdHViUW1ha0xOTklRNGJxUUVoUm5vUkJ5a3M1WXZ0MkIzeXN1MVJmQU8wTnNvb1A4VVBVU3h1TmxIeHNaY1MzSXZEdnVyMmhFNmZnUmE2REFIYmc?oc=5",
+     "s": "YTN",
+     "d": "2026-11-20"
+    },
+    {
+     "t": "미국 주간 신규 실업청구 20만3천건…고용 안정세 지속",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvR0pvbXFEV2dkUDVtak9QUmZNUDVmUlpiYjlqUTZRMGxzUWpHcFEyS25xTkxrU2JPM0I4NTNLZWlCNmpaMm5JNDBNcU8xOVJVNzFtV2V3R0RjMlRwLWh0N1A0b3VVZ1k?oc=5",
+     "s": "연합뉴스TV",
+     "d": "2026-11-19"
+    }
+   ]
   },
   {
    "date": "2026-12-03",
@@ -538,7 +594,21 @@
    "forecast": "54.6",
    "previous": "55.9",
    "actual": "53.7",
-   "category": "지표"
+   "category": "지표",
+   "articles": [
+    {
+     "t": "미국 ISM 제조업 PMI, 제조업 경기의 완만한 둔화 시사할 전망",
+     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPS0F6VU5rV29PWkVSS1NlUnFERlN2MHV3VHdQUXNjbV93UWFwLWhWa3o1c1Z6UEgxYWEybkZPdHJfUng4UE5ENHFKdUg4dzU2NGZ3VDlSOGdFLVAtTlJQNk1XLUNzR0RWOFZseWtodWkwUVphM2d6bk5vVlVpdC1Xc1ZhUl9RYWFnQlBfMndHWkx3VktmUGlsdzBIaDBMNzJaNUtHY2l4YWdSdG9mWVJFd1lYMl9rY29sRGRDTmRqTElzU19wS1h1bENuYWRVdkg0ZzRIa2F6dV9NQnc?oc=5",
+     "s": "www.tmgm.com",
+     "d": "2026-12-01"
+    },
+    {
+     "t": "美 제조업 경기 11개월 연속 확장…고용지수 4년여만에 최고",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pY09VVDVtR0dITHNGMW5WNkZieVlfbWU0OTd4anV1RG5uUklaYUpjLWc4ZV9aa182cGdHMmJvQmJVclZlXzNnVE1KX0ZzWElSSkhES1BHWEFZcjTSAWBBVV95cUxOOGhxUUJoTnZRcEJvSGo4MTN3XzNpOTVLaWNjM04zMjN4U0ZsUWRFaFdqMWFWR2U3QmxCS3lQNlctbG45ckNrcG5FTWh6UjJaTnBxb3liTkxwOWt2VFpvVlE?oc=5",
+     "s": "연합뉴스",
+     "d": "2026-12-01"
+    }
+   ]
   },
   {
    "date": "2026-12-03",
@@ -552,7 +622,21 @@
    "forecast": "54.7",
    "previous": "56.1",
    "actual": "53.8",
-   "category": "지표"
+   "category": "지표",
+   "articles": [
+    {
+     "t": "미국 ISM 제조업 PMI, 제조업 경기의 완만한 둔화 시사할 전망",
+     "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPS0F6VU5rV29PWkVSS1NlUnFERlN2MHV3VHdQUXNjbV93UWFwLWhWa3o1c1Z6UEgxYWEybkZPdHJfUng4UE5ENHFKdUg4dzU2NGZ3VDlSOGdFLVAtTlJQNk1XLUNzR0RWOFZseWtodWkwUVphM2d6bk5vVlVpdC1Xc1ZhUl9RYWFnQlBfMndHWkx3VktmUGlsdzBIaDBMNzJaNUtHY2l4YWdSdG9mWVJFd1lYMl9rY29sRGRDTmRqTElzU19wS1h1bENuYWRVdkg0ZzRIa2F6dV9NQnc?oc=5",
+     "s": "www.tmgm.com",
+     "d": "2026-12-01"
+    },
+    {
+     "t": "美 제조업 경기 11개월 연속 확장…고용지수 4년여만에 최고",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pY09VVDVtR0dITHNGMW5WNkZieVlfbWU0OTd4anV1RG5uUklaYUpjLWc4ZV9aa182cGdHMmJvQmJVclZlXzNnVE1KX0ZzWElSSkhES1BHWEFZcjTSAWBBVV95cUxOOGhxUUJoTnZRcEJvSGo4MTN3XzNpOTVLaWNjM04zMjN4U0ZsUWRFaFdqMWFWR2U3QmxCS3lQNlctbG45ckNrcG5FTWh6UjJaTnBxb3liTkxwOWt2VFpvVlE?oc=5",
+     "s": "연합뉴스",
+     "d": "2026-12-01"
+    }
+   ]
   },
   {
    "date": "2026-12-03",
@@ -640,10 +724,10 @@
      "d": "2026-12-04"
     },
     {
-     "t": "반도체주, 엔비디아(NVDA) 법무부 소환에 '흔들'...다우 지수는 7거래일 연속 상승",
-     "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9JUnZkSWhHVG56c1doMzdPQ3RnWHp4czZJTzBSYUlTMUxKU3AzNDlPZ2cwXzk3YURGaTRnZmdFeHYwbjEwYTdjQnJB?oc=5",
-     "s": "코인리더스",
-     "d": "2026-12-03"
+     "t": "환율 하락에 복잡해진 투자 셈법…\"환차익보다 실적·환위험 따져야\"",
+     "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE05S1Z2Zm1IUmJPbkRMYWVMOUNpd2Q0Q0ZjWXR2T1NMeDAzb01lVEUwOGpWdHQydjlBZmo3WU1yX2FkV25lbTdnSDJtb0t6MTdIM1Y0dHUybEp1djBMZXlN?oc=5",
+     "s": "뉴스1",
+     "d": "2026-12-05"
     }
    ]
   },
@@ -758,16 +842,16 @@
    "importance": 2,
    "articles": [
     {
-     "t": "실적 발표: Hormel Foods, 2026회계연도 4분기 예상치 하회…주가 급락",
-     "u": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10a0RmTHh0ZlVWbFRvczI4WVVBdW9YM3YtLWdyeEhGSkliLWw0VFFSRlV6dzJHMDktdzFjbzNLX1R0VkllbXBVLUc3d1JUbTllSlF4Zkplald2dVhNMUhNNkFFSlpFZy1wWWVaZURuNA?oc=5",
-     "s": "Investing.com 한국어",
-     "d": "2026-12-03"
-    },
-    {
      "t": "Hormel Foods, Brakebush 인수 후 실적 발표",
-     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYzU4d2NLaE5TZno3a3JVc1NKTUVwYkNZSmJOeVoyN0VfeWNHU25UY1JucTFWSUJwTXhsOHdXRTVyYkpka3dROWNhOTNkQ1QzaTdYMGNDUUxONTl4WWhNaWp5cXV3cUt5TE1ZTUVwNkJlbUQxb3IyMWRLTlVDaHBrNjVnaGh1VVU2VWRENl9mcy1xUQ?oc=5",
+     "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVnFKeTQ2SFFTN0RjLV9vRFFHRXprLXItOHNDdjlFNjBZYUNiUllZZ20zdmtuOFBBQ2ZEbjBQbkFPUkxpNk5aWWI3cFI1Vjd2MFY1VWpJOWNmY09CVXZpb3dQdG90X3Fsc3dDcXRTZk9zTVY1VHhEb1JqNC1pSWxpZ0ZYRjlBZw?oc=5",
      "s": "데일리바이트(DAILY BYTE)",
      "d": "2026-12-02"
+    },
+    {
+     "t": "Hormel Foods, 실적 부진에 52주 신저가",
+     "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNa21idlU5MVRubENyaHc5b0hxUll4RXQ0VEJyZUpSTnFCMlkydVdGUFBmcFByYjc3QzBMdlVpV0swbFg4S1dqOEJVN2V4VUlneHVQVUc4Yjh4cVFyQ2R3Yzh6M3RuT2EyVi1KaXQ3ZlNncFNTRDB1Ykh4d1Z5bzZqd0JZRnFSVHlIVnd3Ry1SNFdMZw?oc=5",
+     "s": "데일리바이트(DAILY BYTE)",
+     "d": "2026-12-03"
     }
    ]
   },
@@ -923,7 +1007,21 @@
    "forecast": "",
    "previous": "7.9%",
    "actual": "7.5%",
-   "category": "지표"
+   "category": "지표",
+   "articles": [
+    {
+     "t": "미국 11월 고용 6천명 줄어…예상치 밑돌아",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56U2FHc3lEdlVIVGtKR1lPc05NOWJYUlZWcS02MmpVRE9LZnFPc01UMFFNd09IdXFjd3ZLOVI3MGJCOFhZVXNjMEVIQ0pkOTk0TEF4RWt2Qm9fVW5FcFM2azlzX2VjUkU?oc=5",
+     "s": "연합뉴스TV",
+     "d": "2026-12-04"
+    },
+    {
+     "t": "미국 11월 고용 제자리…비농업 일자리 6000개 줄고 실업률 4.0%",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZa2xEQ0RyR2VNMHAybWlSSGIwNG82MHU1WEtHM1E4bkNoQnlNRDRZUGpxeXJKWUw1SklVaTB2NEhEUzlJa0hMcGF2YjRJVmNnVEVXR3JMLUttUG1SdlF0bW9IWHJZUmM?oc=5",
+     "s": "제민일보",
+     "d": "2026-12-04"
+    }
+   ]
   },
   {
    "date": "2026-12-04",
@@ -937,7 +1035,21 @@
    "forecast": "4.1%",
    "previous": "4.1%",
    "actual": "4.0%",
-   "category": "지표"
+   "category": "지표",
+   "articles": [
+    {
+     "t": "미국 11월 고용 6천명 줄어…예상치 밑돌아",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56U2FHc3lEdlVIVGtKR1lPc05NOWJYUlZWcS02MmpVRE9LZnFPc01UMFFNd09IdXFjd3ZLOVI3MGJCOFhZVXNjMEVIQ0pkOTk0TEF4RWt2Qm9fVW5FcFM2azlzX2VjUkU?oc=5",
+     "s": "연합뉴스TV",
+     "d": "2026-12-04"
+    },
+    {
+     "t": "미국 11월 고용 제자리…비농업 일자리 6000개 줄고 실업률 4.0%",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZa2xEQ0RyR2VNMHAybWlSSGIwNG82MHU1WEtHM1E4bkNoQnlNRDRZUGpxeXJKWUw1SklVaTB2NEhEUzlJa0hMcGF2YjRJVmNnVEVXR3JMLUttUG1SdlF0bW9IWHJZUmM?oc=5",
+     "s": "제민일보",
+     "d": "2026-12-04"
+    }
+   ]
   },
   {
    "date": "2026-12-05",
@@ -951,7 +1063,21 @@
    "forecast": "53.4",
    "previous": "51.5",
    "actual": "55.7",
-   "category": "지표"
+   "category": "지표",
+   "articles": [
+    {
+     "t": "미시간대 11월 소비자심리지수 51.5…1년 기대 인플레 '4.7→3.7%' 급락",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aaDI4aGtuNGpoSnZ0MXlqb21lOG5LUHk4Vk5EeG94UWlnZHFfTVdMNVRLX3c5bU5zUGN2dnJpYmhud2dhZEVJbnIydUVBR1AxeHMxNDBvbmFqUE8tdUlVekRyQUFGQ2VxUE9CQ252SzI?oc=5",
+     "s": "연합인포맥스",
+     "d": "2026-11-21"
+    },
+    {
+     "t": "미국 소비자심리 10개월 만에 최고…“생활비 불만은 지속”",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04UUR0aGx2NzRaUllnbjhVYlpqRmQ2M2d6dEJnRXQzS0JoenZFbFpIX3JybWUtckwyRVlXMjJLN2w1cURZSm5BMjgyb0ZaVzlqdXhuWDRRT1E0QlE?oc=5",
+     "s": "KBS 뉴스",
+     "d": "2026-12-04"
+    }
+   ]
   },
   {
    "date": "2026-12-08",
@@ -1012,7 +1138,7 @@
    "title": "비농업 생산성",
    "title_en": "Nonfarm Productivity",
    "importance": 2,
-   "forecast": "3.6%",
+   "forecast": "4.3%",
    "previous": "3.6%",
    "actual": "",
    "category": "지표",
@@ -1040,7 +1166,7 @@
    "title": "무역수지",
    "title_en": "Trade Balance",
    "importance": 2,
-   "forecast": "",
+   "forecast": "-119.40B",
    "previous": "-105.00B",
    "actual": "",
    "category": "지표",
@@ -1068,7 +1194,7 @@
    "title": "단위노동비용",
    "title_en": "Unit Labor Costs",
    "importance": 2,
-   "forecast": "-0.7%",
+   "forecast": "-1.4%",
    "previous": "-0.7%",
    "actual": "",
    "category": "지표",
@@ -1105,16 +1231,16 @@
    "importance": 2,
    "articles": [
     {
-     "t": "시놉시스, 12월 9일 실적 발표 전후 주가 7.5% 변동 예상",
-     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BMTNlaW1zRVVuSDR1YzZkaTRHRGVSV3YwekcxWUhfbmstdWVTYXFwNk9VcDNRNDRjRkQxbWdzVUxsQ1FfUjkxSEtqc0t4Wkgzd0wxNFB2T0xtVlo2alJBc19hMkFzS3dhajcyYzdkMnpmUjJUdU9R?oc=5",
+     "t": "KeyBanc, 시놉시스 2026회계연도 4분기 실적 앞두고 비중확대 유지",
+     "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBOemtTeDBuNnltUWpWRjZabGw5SU9wdTVBanRuaXZVeVR4ZVBZMmNBM09MTlFqYm5GMlUtWTdrMjZ0SE1abkN6QXBDUlpKVFhRUzR6d0FveWFYT0Ntc2k5NmMxQ3V6T3ZSSHdndU5UZExzTE9s?oc=5",
      "s": "Investing.com 한국어",
      "d": "2026-12-01"
     },
     {
-     "t": "시노프시스(SNPS) 주가, 긍정적인 실적 전망에 힘입어 17% 과대평가되었을 가능성",
-     "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaEFvSGpDc2d3NjM0YjBSMUU2dGVsT1B4WllEaHJTUzMzM05pOG9VaHVTMHBKVExlbGZGNDFBNEROSUJHOVlBQ0xTTEFSNUZIMGNlUjRONXR1eGExRnhlazBfNmZxcUpseUQ4VEgyZ1NoQWY4UWN3a1BCNTNERmFWU3o0TF90ZHc3NHdsUkVQemp6UUZC0gGUAUFVX3lxTFBoQW9IakNzZ3c2MzRiMFIxRTZ0ZWxPUHhaWURoclNTMzMzTmk4b1VodVMwcEpUTGVsZkY0MUE0RE5JQkc5WUFDTFNMQVI1RkgwY2VSNE41dHV4YTFGeGVrMF82ZnFxSmx5RDhUSDJnU2hBZjhRY3drUEI1M0RGYVZTejRMX3Rkdzc0d2xSRVB6anpRRkI?oc=5",
-     "s": "Simply Wall St",
-     "d": "2026-12-04"
+     "t": "시놉시스, 12월 9일 실적 발표 전후 주가 7.5% 변동 예상",
+     "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9BMTNlaW1zRVVuSDR1YzZkaTRHRGVSV3YwekcxWUhfbmstdWVTYXFwNk9VcDNRNDRjRkQxbWdzVUxsQ1FfUjkxSEtqc0t4Wkgzd0wxNFB2T0xtVlo2alJBc19hMkFzS3dhajcyYzdkMnpmUjJUdU9R?oc=5",
+     "s": "Investing.com 한국어",
+     "d": "2026-12-01"
     }
    ]
   },
@@ -1273,16 +1399,16 @@
    "importance": 3,
    "articles": [
     {
+     "t": "뉴욕증시 연말 변동성 확대…브로드컴 실적·미국 연준 금리 결정에 쏠린 눈",
+     "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Del8zZ3JjdmVFQUlyb21oMUloZloyb0d6MjdDWVA4SWd2VGJwalJyWTVZcU5KelVzcUxBcWF0TEM3Zi1QTmN1NUxuZDh2NXQtQTY5TGhNVV8xWmVyVy1LT3ZwZVpvQQ?oc=5",
+     "s": "제민일보",
+     "d": "2026-12-05"
+    },
+    {
      "t": "브로드컴 옵션시장, 12월 10일 실적 발표 전후 주가 7% 변동 예상 By Investing.com",
      "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTSTh3NUJycWZ0d1VfXzBJN2ExXy1JSWV4OThwaWphcmJPSFJ4Y2JYLVpUWkt4bGFCaFNDc1pIazlYNlpndU5INE1LQXBuRHFYaDFrazNUZzRVNkI4MXFyS2hibEtWNlZmOUYyaGRXbXB0M3BaQnpZ?oc=5",
      "s": "Investing.com 한국어",
      "d": "2026-12-02"
-    },
-    {
-     "t": "브로드컴(AVGO), 9일 실적 공개 앞두고 AI 반도체 성장세에 이목 집중",
-     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wU3h2bnpzM1RTX21wRlFoSmFoMWprNUlCMl9NbU1lbDhYZ3R6dC1EQzk2dmwzXzdja3hSYUhrejBNazBhclFNMXJRUUg4ZG8tQ1h0TENLMnlXZjZvc3R3cTNsOXd5bG8?oc=5",
-     "s": "제민일보",
-     "d": "2026-12-04"
     }
    ]
   },
@@ -1326,8 +1452,8 @@
    "title": "기존주택판매",
    "title_en": "Existing Home Sales",
    "importance": 2,
-   "forecast": "",
-   "previous": "-5.5%",
+   "forecast": "3.65M",
+   "previous": "3.75M",
    "actual": "",
    "category": "지표",
    "articles": [
@@ -1355,7 +1481,7 @@
    "title_en": "Existing Home Sales",
    "importance": 2,
    "forecast": "",
-   "previous": "3.75M",
+   "previous": "-5.5%",
    "actual": "",
    "category": "지표",
    "articles": [
@@ -1385,7 +1511,21 @@
    "forecast": "",
    "previous": "",
    "actual": "",
-   "category": "지표"
+   "category": "지표",
+   "articles": [
+    {
+     "t": "10월 미국 FOMC서 추가 금리인상 의견 잇따라…‘빅스텝’ 거론도",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HN1R5UTFiZWR6ZVZtZEt2dmVycnRvOGtjR2g0ZmNMdFJaUlpKVUltVUhRTFRJN21VQlJ4OHdfVUg0b0FySTZoZkRqWVRnQklkT05WNDJySjB6MEE?oc=5",
+     "s": "KBS 뉴스",
+     "d": "2026-11-19"
+    },
+    {
+     "t": "월가 전문가 \"다음 주 FOMC, 사이클 마지막 금리 인상될 것\"",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3X0dYUG5YNlRuaXdaMVR4YlZ4VHFOZXlENENQcjJSd25ITnJBWUQ2cGVjZ01jWDZFampqaTJ5YlVzZnpuUnBuQ29WMmxEWDNMZ0dMaXhSQmk4b1RtbVNIczFCNk9QdGpHQTVOdm9nVGg?oc=5",
+     "s": "연합인포맥스",
+     "d": "2026-12-01"
+    }
+   ]
   },
   {
    "date": "2026-12-10",
@@ -1399,7 +1539,21 @@
    "forecast": "",
    "previous": "",
    "actual": "",
-   "category": "지표"
+   "category": "지표",
+   "articles": [
+    {
+     "t": "10월 미국 FOMC서 추가 금리인상 의견 잇따라…‘빅스텝’ 거론도",
+     "u": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HN1R5UTFiZWR6ZVZtZEt2dmVycnRvOGtjR2g0ZmNMdFJaUlpKVUltVUhRTFRJN21VQlJ4OHdfVUg0b0FySTZoZkRqWVRnQklkT05WNDJySjB6MEE?oc=5",
+     "s": "KBS 뉴스",
+     "d": "2026-11-19"
+    },
+    {
+     "t": "월가 전문가 \"다음 주 FOMC, 사이클 마지막 금리 인상될 것\"",
+     "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3X0dYUG5YNlRuaXdaMVR4YlZ4VHFOZXlENENQcjJSd25ITnJBWUQ2cGVjZ01jWDZFampqaTJ5YlVzZnpuUnBuQ29WMmxEWDNMZ0dMaXhSQmk4b1RtbVNIczFCNk9QdGpHQTVOdm9nVGg?oc=5",
+     "s": "연합인포맥스",
+     "d": "2026-12-01"
+    }
+   ]
   },
   {
    "date": "2026-12-10",
@@ -1466,7 +1620,7 @@
    "title": "근원 소비자물가 (전년比)",
    "title_en": "Core CPI",
    "importance": 3,
-   "forecast": "",
+   "forecast": "2.9%",
    "previous": "2.6%",
    "actual": "",
    "category": "지표",
@@ -1494,7 +1648,7 @@
    "title": "소비자물가(CPI) (전월比)",
    "title_en": "CPI",
    "importance": 3,
-   "forecast": "0.0%",
+   "forecast": "-0.1%",
    "previous": "0.4%",
    "actual": "",
    "category": "지표",
@@ -1522,7 +1676,7 @@
    "title": "소비자물가(CPI) (전년比)",
    "title_en": "CPI",
    "importance": 3,
-   "forecast": "",
+   "forecast": "3.7%",
    "previous": "3.7%",
    "actual": "",
    "category": "지표",
@@ -1553,7 +1707,21 @@
    "forecast": "",
    "previous": "1,730K",
    "actual": "",
-   "category": "지표"
+   "category": "지표",
+   "articles": [
+    {
+     "t": "미국 주간 신규 실업 청구 20만 3천 건...고용 안정세 지속",
+     "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1McU5kdHViUW1ha0xOTklRNGJxUUVoUm5vUkJ5a3M1WXZ0MkIzeXN1MVJmQU8wTnNvb1A4VVBVU3h1TmxIeHNaY1MzSXZEdnVyMmhFNmZnUmE2REFIYmc?oc=5",
+     "s": "YTN",
+     "d": "2026-11-20"
+    },
+    {
+     "t": "미국 주간 신규 실업청구 20만3천건…고용 안정세 지속",
+     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvR0pvbXFEV2dkUDVtak9QUmZNUDVmUlpiYjlqUTZRMGxzUWpHcFEyS25xTkxrU2JPM0I4NTNLZWlCNmpaMm5JNDBNcU8xOVJVNzFtV2V3R0RjMlRwLWh0N1A0b3VVZ1k?oc=5",
+     "s": "연합뉴스TV",
+     "d": "2026-11-19"
+    }
+   ]
   },
   {
    "date": "2026-12-10",
@@ -1564,7 +1732,7 @@
    "title": "신규 실업수당청구",
    "title_en": "Initial Jobless Claims",
    "importance": 2,
-   "forecast": "",
+   "forecast": "193K",
    "previous": "181K",
    "actual": "",
    "category": "지표",
@@ -2325,10 +2493,10 @@
      "d": "2026-11-11"
     },
     {
-     "t": "마이크론 주가 급락에 PER 3.8배...월가서 ‘저평가’ vs ‘실적 둔화’ 논쟁",
-     "u": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JeV92c01XRndnYm9BMGRsU2V4aXlXQ05qUVFfTjFXQnE5NWNlSGd3R2QwQVdmZXg3bmpES0RGa0tUYVpUazdqQ01WVjNxV2FZYXJkVFVjODVLX0kwb2ZPWWMyVk5FNnM?oc=5",
-     "s": "M이코노미뉴스",
-     "d": "2026-11-09"
+     "t": "[리포트 브리핑]하나마이크론, '단기 실적 변동성 확대는 매수 기회로' 목표가 49,000원 - 메리츠증권",
+     "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YOEhWQnZwM1RiWEg0dkxaX2FDZTZFaVk4Qi1nS0phaTBvSV8yYzJnZ3laeFlsLVZrVldleGU5cUMzUE1rVTA2ajQzUVpYU2ZyXzEwWDYwMlIxd3Nw?oc=5",
+     "s": "뉴스핌",
+     "d": "2026-11-11"
     }
    ]
   },
