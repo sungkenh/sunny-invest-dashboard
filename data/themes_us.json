@@ -1,5 +1,5 @@
 {
- "_updated": "2026-12-10T02:13:41",
+ "_updated": "2026-12-10T21:52:59",
  "mkt": "us",
  "benchmark": "S&P 500",
  "riskOff": false,
@@ -15,109 +15,109 @@
    "warns": [
     "하락추세 가능 — 저가매수 아님"
    ],
-   "conf": 66,
+   "conf": 67,
    "confBand": "보통",
-   "score": -80,
+   "score": -85,
    "pts": [
-    "최근 6개월 -17.0% · S&P 500 대비 -16.9%p — 지수 하회 (12개월 +11.1%)",
+    "최근 6개월 -22.5% · S&P 500 대비 -17.8%p — 지수 하회 (12개월 +9.8%)",
     "구성 4종목 중 0개 50일선 위 · 0개 3개월 상승 — 폭 0%, 참여 제한적",
-    "52주 고점 대비 -33.7% · 20일 이격 -9.3% · 변동성 지수 대비 3.3배 — 종합 -80/100 (리스크 −10)"
+    "52주 고점 대비 -35.1% · 20일 이격 -10.1% · 변동성 지수 대비 3.1배 — 종합 -85/100 (리스크 −10)"
    ],
-   "perf": 0.0,
+   "perf": -3.86,
    "lead": {
-    "name": "엔비디아",
-    "pct": 0.0
+    "name": "브로드컴",
+    "pct": 1.99
    },
    "picks": [
     {
      "name": "엔비디아",
-     "pct": 0.0
+     "pct": -5.46
     },
     {
      "name": "브로드컴",
-     "pct": 0.0
+     "pct": 1.99
     },
     {
      "name": "AMD",
-     "pct": 0.0
+     "pct": -6.94
     },
     {
      "name": "TSMC",
-     "pct": 0.0
+     "pct": -5.03
     }
    ],
    "cat": {
-    "ti": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
-    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5",
-    "src": "Reuters",
-    "tm": "2시간 전"
+    "ti": "TSMC’s November sales jump as AI chip demand stays strong",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aUTdQb044OFFuZ25FZHVUYWhUUUR6a0Z2NUhnV2Q1ZWpxQmM0cHJQbEVya1BiN1VFQTZwVGEycGJWN3RsQWtJNEdEekpzdEMyUE8yT1MxUk9WY29EeVZwR3JsRzZzd3lIdGVMbDYwenXSAXZBVV95cUxNSUhydXlMTFlreXNKM3JaaXlTZ1V4dE91dGJkQXMydXFkVUVic19TYVpzbXd4VDRRRGZqWFZNR19oX0kxYnVsYk44LU9lbDNPNkZFTms3QUcwdWp5MDQyZUxwY3BlSzJ0R0NlVXlnY1R5MU5uWGVn?oc=5",
+    "src": "CNBC",
+    "tm": "15시간 전"
    },
    "metrics": {
-    "r126": -0.1699,
-    "rs": -0.1687,
+    "r126": -0.2252,
+    "rs": -0.1782,
     "breadth": 0.0,
-    "ext20": -0.093,
-    "rsi14": 39.4,
-    "volRatio": 3.29,
-    "curDD": -0.3368,
+    "ext20": -0.1014,
+    "rsi14": 38.9,
+    "volRatio": 3.13,
+    "curDD": -0.3505,
     "penalty": 10,
-    "driver": -70
+    "driver": -75
    }
   },
   {
    "nm": "빅테크 · 소프트웨어",
    "desk": "테크 데스크",
    "thesis": "AI 수익화 초기 국면 — 클라우드·광고 현금흐름이 투자를 뒷받침",
-   "op": "op-buy",
-   "opTxt": "비중확대",
+   "op": "op-hold",
+   "opTxt": "중립",
    "warns": [],
-   "conf": 59,
+   "conf": 52,
    "confBand": "보통",
-   "score": 37,
+   "score": 24,
    "pts": [
-    "최근 6개월 +10.5% · S&P 500 대비 +10.6%p — 지수 상회 (12개월 -2.9%)",
-    "구성 4종목 중 2개 50일선 위 · 2개 3개월 상승 — 폭 50%, 참여 보통",
-    "52주 고점 대비 -14.2% · 20일 이격 +2.8% · 변동성 지수 대비 1.4배 — 종합 +37/100 (리스크 −0)"
+    "최근 6개월 +6.3% · S&P 500 대비 +11.0%p — 지수 상회 (12개월 -6.4%)",
+    "구성 4종목 중 0개 50일선 위 · 2개 3개월 상승 — 폭 25%, 참여 제한적",
+    "52주 고점 대비 -17.5% · 20일 이격 -0.9% · 변동성 지수 대비 1.4배 — 종합 +24/100 (리스크 −0)"
    ],
-   "perf": 0.0,
+   "perf": -2.89,
    "lead": {
-    "name": "마이크로소프트",
-    "pct": 0.0
+    "name": "메타",
+    "pct": -0.28
    },
    "picks": [
     {
      "name": "마이크로소프트",
-     "pct": 0.0
+     "pct": -3.56
     },
     {
      "name": "알파벳",
-     "pct": 0.0
+     "pct": -3.74
     },
     {
      "name": "메타",
-     "pct": 0.0
+     "pct": -0.28
     },
     {
      "name": "팔란티어",
-     "pct": 0.0
+     "pct": -4.0
     }
    ],
    "cat": {
-    "ti": "UK warns of active exploitation of critical Microsoft software flaw",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMHpsYjdMMm1KSGplUmtKUUZ6a2JkeUkzSWM4b3Y1UXBlU3hKcDQwOWRKazFxNTh5WWpCb05IU2cxaDQ5VGcxOU9YSkRNN09NWjVQU1h2MkFmQ1NydkZYejcxb3dFS0xBM0hOM19qTGFHb0hVLVFQM0hHQ0E2S1FWZTd6WDJLTmFyXzlOeHgwSXd0NkZwS29wZ19YZlRnSlRvdzNrcXdn?oc=5",
-    "src": "Reuters",
-    "tm": "8시간 전"
+    "ti": "Can a Newly FDA-Cleared CT AI Software Improve Detection of Incidental Aortic Dilation?",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbFdzTFU0TFN6REJjMGpQRFFGeURhWjQ0QUQ1eXFLejh3VVluYlgyeXpQMXoyejFERC14S255dV9Eem81VzAzRWJmRFdiNUp5RTdtc1NQWWlNUHBKVU9EZ0FhVGdZRHJaNUF5QjA3Y1ZyMXFpcVRQNFk0YlMya2preHNLbUdkWkl2YUY3LTdxcVY2dUZTMHYyVmJwTk5TX0dPRmp6SVh1RjhObXoyYWFUMW54YTJMcnRH?oc=5",
+    "src": "Diagnostic Imaging",
+    "tm": "2시간 전"
    },
    "metrics": {
-    "r126": 0.1048,
-    "rs": 0.106,
-    "breadth": 0.5,
-    "ext20": 0.0282,
-    "rsi14": 52.2,
+    "r126": 0.0627,
+    "rs": 0.1097,
+    "breadth": 0.25,
+    "ext20": -0.0087,
+    "rsi14": 44.0,
     "volRatio": 1.36,
-    "curDD": -0.1417,
+    "curDD": -0.175,
     "penalty": 0,
-    "driver": 37
+    "driver": 24
    }
   },
   {
@@ -129,53 +129,53 @@
    "warns": [
     "하락추세 가능 — 저가매수 아님"
    ],
-   "conf": 79,
+   "conf": 83,
    "confBand": "높음",
-   "score": -82,
+   "score": -90,
    "pts": [
-    "최근 6개월 -10.7% · S&P 500 대비 -10.6%p — 지수 하회 (12개월 -23.6%)",
-    "구성 4종목 중 0개 50일선 위 · 0개 3개월 상승 — 폭 0%, 참여 제한적",
-    "52주 고점 대비 -30.5% · 20일 이격 -1.8% · 변동성 지수 대비 2.0배 — 종합 -82/100 (리스크 −5)"
+    "최근 6개월 -16.4% · S&P 500 대비 -11.7%p — 지수 하회 (12개월 -26.8%)",
+    "구성 4종목 중 1개 50일선 위 · 0개 3개월 상승 — 폭 13%, 참여 제한적",
+    "52주 고점 대비 -32.5% · 20일 이격 -4.0% · 변동성 지수 대비 2.1배 — 종합 -90/100 (리스크 −6)"
    ],
-   "perf": 0.0,
+   "perf": -4.4,
    "lead": {
-    "name": "GE버노바",
-    "pct": 0.0
+    "name": "NRG에너지",
+    "pct": -3.17
    },
    "picks": [
     {
      "name": "GE버노바",
-     "pct": 0.0
+     "pct": -6.71
     },
     {
      "name": "비스트라",
-     "pct": 0.0
+     "pct": -3.96
     },
     {
      "name": "콘스텔레이션",
-     "pct": 0.0
+     "pct": -3.78
     },
     {
      "name": "NRG에너지",
-     "pct": 0.0
+     "pct": -3.17
     }
    ],
    "cat": {
     "ti": "Vistra, Diamondback form JV to build $2.3 billion Texas power project for AI data center",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPLXpMd1lrTEd4UVoyRUs5bmctWTYyMHktakoya29zSTFRSTVJa0ZPMlM4aGpKSUxBTVJoOFBLX1hIOTFROW9nbDd3a1I1UVJZRHY1RHNJTjR5ZHplell1Q3laVkJxb1dBSzFfbUJtLUh0VzBYcXJqMmJkandESDFrU2VrWVlJUnVWcml4MTVaV2tDVGVZR2Z3eFEzNDgzWHFOMW5mNm4wZFRzYmZvemVsLXRBYUVpcDU1T3Jva0U2ZnJSV0ZLNjBHQklNaw?oc=5",
     "src": "Reuters",
-    "tm": "2일 전"
+    "tm": "3일 전"
    },
    "metrics": {
-    "r126": -0.1075,
-    "rs": -0.1062,
-    "breadth": 0.0,
-    "ext20": -0.0178,
-    "rsi14": 45.3,
-    "volRatio": 2.04,
-    "curDD": -0.3054,
-    "penalty": 5,
-    "driver": -77
+    "r126": -0.1641,
+    "rs": -0.1171,
+    "breadth": 0.125,
+    "ext20": -0.0398,
+    "rsi14": 42.9,
+    "volRatio": 2.06,
+    "curDD": -0.3251,
+    "penalty": 6,
+    "driver": -84
    }
   },
   {
@@ -185,53 +185,53 @@
    "op": "op-buy",
    "opTxt": "비중확대",
    "warns": [],
-   "conf": 79,
+   "conf": 77,
    "confBand": "높음",
-   "score": 60,
+   "score": 54,
    "pts": [
-    "최근 6개월 +12.7% · S&P 500 대비 +12.8%p — 지수 상회 (12개월 +15.8%)",
+    "최근 6개월 +8.4% · S&P 500 대비 +13.1%p — 지수 상회 (12개월 +14.6%)",
     "구성 4종목 중 4개 50일선 위 · 4개 3개월 상승 — 폭 100%, 참여 광범위",
-    "52주 고점 대비 -9.4% · 20일 이격 +3.3% · 변동성 지수 대비 0.7배 — 종합 +60/100 (리스크 −0)"
+    "52주 고점 대비 -9.4% · 20일 이격 +3.1% · 변동성 지수 대비 0.7배 — 종합 +54/100 (리스크 −0)"
    ],
-   "perf": 0.0,
+   "perf": -0.32,
    "lead": {
-    "name": "RTX",
-    "pct": 0.0
+    "name": "노스롭그루먼",
+    "pct": 0.32
    },
    "picks": [
     {
      "name": "RTX",
-     "pct": 0.0
+     "pct": -0.44
     },
     {
      "name": "록히드마틴",
-     "pct": 0.0
+     "pct": -0.56
     },
     {
      "name": "노스롭그루먼",
-     "pct": 0.0
+     "pct": 0.32
     },
     {
      "name": "제너럴다이내믹스",
-     "pct": 0.0
+     "pct": -0.62
     }
    ],
    "cat": {
     "ti": "Kongsberg Lands First Order For Australian Missile Site",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMGk0Y3M0LVZkd2wtXy1xQlduNFN4TkVpM3lMb3N0b3RtTEppOEZTOXJaTERHM0NPeEJydkhRV1dmUUhra0lxSmlZcjhFcFBlS1hoV25RcTJWZ2YtX2c4eUlFTWtibTBOM0hud2tGRFFEVTZyMGM0R2hTemtHakhmVnFDTW5VUzNYeVFZRHZLY3d1UzFGNk43aTlRaE1zd1BaUFEyV29kcngzV3Ny?oc=5",
     "src": "Aviation Week",
-    "tm": "2일 전"
+    "tm": "3일 전"
    },
    "metrics": {
-    "r126": 0.1268,
-    "rs": 0.128,
+    "r126": 0.0837,
+    "rs": 0.1307,
     "breadth": 1.0,
-    "ext20": 0.0328,
-    "rsi14": 61.8,
-    "volRatio": 0.69,
-    "curDD": -0.0935,
+    "ext20": 0.0308,
+    "rsi14": 61.0,
+    "volRatio": 0.66,
+    "curDD": -0.0939,
     "penalty": 0,
-    "driver": 60
+    "driver": 54
    }
   },
   {
@@ -241,53 +241,53 @@
    "op": "op-buy",
    "opTxt": "비중확대",
    "warns": [],
-   "conf": 85,
-   "confBand": "높음",
-   "score": 62,
+   "conf": 67,
+   "confBand": "보통",
+   "score": 35,
    "pts": [
-    "최근 6개월 +9.4% · S&P 500 대비 +9.5%p — 지수 상회 (12개월 +16.4%)",
+    "최근 6개월 +6.3% · S&P 500 대비 +11.0%p — 지수 상회 (12개월 +12.5%)",
     "구성 4종목 중 3개 50일선 위 · 2개 3개월 상승 — 폭 63%, 참여 광범위",
-    "52주 고점 대비 -4.0% · 20일 이격 +0.4% · 변동성 지수 대비 0.9배 — 종합 +62/100 (리스크 −0)"
+    "52주 고점 대비 -6.0% · 20일 이격 -1.4% · 변동성 지수 대비 0.9배 — 종합 +35/100 (리스크 −0)"
    ],
-   "perf": 0.0,
+   "perf": -2.06,
    "lead": {
-    "name": "일라이릴리",
-    "pct": 0.0
+    "name": "애브비",
+    "pct": 0.51
    },
    "picks": [
     {
      "name": "일라이릴리",
-     "pct": 0.0
+     "pct": -2.68
     },
     {
      "name": "노보노디스크",
-     "pct": 0.0
+     "pct": -2.26
     },
     {
      "name": "유나이티드헬스",
-     "pct": 0.0
+     "pct": -3.8
     },
     {
      "name": "애브비",
-     "pct": 0.0
+     "pct": 0.51
     }
    ],
    "cat": {
-    "ti": "Eli Lilly says its next-generation weight loss drug beat Zepbound in head-to-head clinical trial",
-    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTdnaGpscmU4VXJfVE5oSDEzX2wxd3ozNTVIOTZDY3dOVUZlOE1UTE1uZmpmY0lmVkhKS19ya1hLS3lMNHBwQVp6VFZORlNROVFRTGFvNmtFSmhaTElzSF84Tldzb2E0eVg4MFJzem9ROGtIWUw1Z0hrNTV3TlVUUDJaMnllSEhYUXJDQ2E0Zm9vSEE1aF9vRDVmZ1FhUdIBowFBVV95cUxOeUw3WXVSX1hOYnkxbjludnNSdXd2N2owUVRjZUh1Z1dZRk9uTlJVUmhVZUFiYjVOc0lXeWstQkZnNWtLV3VTZlF2RFF6WmRUYVJROG84MWM2R1FiWHM0WHh2YlJuckdtYms1WVlkanR1eGtQWVRQNFZuTENXVW5HeEdQUnRUd1FESkhocTNSaldxeVh6al9oR3M5QmVZRF9pTVVZ?oc=5",
-    "src": "ABC News - Breaking News, Latest News and Videos",
-    "tm": "1일 전"
+    "ti": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYjJVNzlFYWFuRmt5RGdObTlLQTNWZ0V5N09rMlVxcFhLb1lTZHl5QThpRTBYWHFYWWI4N1FCb0pJZ0ZveEdOMFR0Q3Q5djlmcjU3cHJTbnJsMF93c0JDQXViRjlrTzlUZ1huWG5ERGNFdUpONm5ieXBRclFZLTQ4V0tDVDVlQdIBiwFBVV95cUxQc0l0Z1B4V0VQYkRqSjYxMkJJWEtubUlrYzQ3THp6RndvalRFSTJmZFVGQmJ1enJqQkdZbFBQT1JVSnF4R3VIbDRTTUdkTzRfQzVoZVZNYVg4QVlxZ25JZDlPdWNRc0U3SEdPZ3hHNEhtcTFKbzBBc2NyZDJ0OVFrclItdjlSVVg2RkVj?oc=5",
+    "src": "CNBC",
+    "tm": "3일 전"
    },
    "metrics": {
-    "r126": 0.0941,
-    "rs": 0.0953,
+    "r126": 0.0633,
+    "rs": 0.1103,
     "breadth": 0.625,
-    "ext20": 0.0038,
-    "rsi14": 52.8,
-    "volRatio": 0.95,
-    "curDD": -0.0403,
+    "ext20": -0.0139,
+    "rsi14": 45.3,
+    "volRatio": 0.93,
+    "curDD": -0.0596,
     "penalty": 0,
-    "driver": 62
+    "driver": 35
    }
   },
   {
@@ -299,53 +299,53 @@
    "warns": [
     "하락추세 가능 — 저가매수 아님"
    ],
-   "conf": 82,
+   "conf": 83,
    "confBand": "높음",
-   "score": -87,
+   "score": -92,
    "pts": [
-    "최근 6개월 -13.4% · S&P 500 대비 -13.2%p — 지수 하회 (12개월 -7.3%)",
+    "최근 6개월 -17.6% · S&P 500 대비 -12.9%p — 지수 하회 (12개월 -11.1%)",
     "구성 4종목 중 0개 50일선 위 · 0개 3개월 상승 — 폭 0%, 참여 제한적",
-    "52주 고점 대비 -23.1% · 20일 이격 -4.1% · 변동성 지수 대비 1.0배 — 종합 -87/100 (리스크 −0)"
+    "52주 고점 대비 -25.2% · 20일 이격 -6.1% · 변동성 지수 대비 1.0배 — 종합 -92/100 (리스크 −0)"
    ],
-   "perf": 0.0,
+   "perf": -3.05,
    "lead": {
-    "name": "JP모건",
-    "pct": 0.0
+    "name": "뱅크오브아메리카",
+    "pct": -2.41
    },
    "picks": [
     {
      "name": "JP모건",
-     "pct": 0.0
+     "pct": -3.04
     },
     {
      "name": "골드만삭스",
-     "pct": 0.0
+     "pct": -3.13
     },
     {
      "name": "뱅크오브아메리카",
-     "pct": 0.0
+     "pct": -2.41
     },
     {
      "name": "모건스탠리",
-     "pct": 0.0
+     "pct": -3.6
     }
    ],
    "cat": {
-    "ti": "3 US Bank Stocks Facing The Biggest Fed Rate Test",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUTRSSUxQbHlQb0x5bEM3OXV2MWNQdmZSN1dVZTJyNnhneVR2Z0FmNFoyUkVxZFJzWnBIdHVsTEplbGk2ajEtUGEzM3VUU0NMS3BqMU01aWFGeWhNSkJpdWU2amdWaFRicnltZ1FVTk5nUW5FZGVoRGpfQk9Ma0doVWlFaUExaUg5aVJTbllsdHp5dw?oc=5",
-    "src": "Yahoo Finance",
-    "tm": "14일 전"
+    "ti": "Fed's Hawkish Pivot: Will Big Banks Have Edge Over Regional Lenders?",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZjJDUDRBb1BzWFpxYzBxV3lTSkhxRzlqbGlFOGJNaG9TTk9EVWd0TmxYaTQxTm5lQzh4RzVFMloxazIxRWFxcEg5U1NwSUliaHp2QzlPdnViVjRkaUZUV1VRQjdGeVc4YkFTTDk5UEtBQlJabHhmaXVQX1lVRDRTakQtYzMydklHNFNEeFU1SHRSZVNHanNhU09pd0tGYlhudlF4akpaSURBMVhiNWtUZ0dGbDB0cnlHV2NiLVZvRQ?oc=5",
+    "src": "TradingView",
+    "tm": "7시간 전"
    },
    "metrics": {
-    "r126": -0.1336,
-    "rs": -0.1324,
+    "r126": -0.1763,
+    "rs": -0.1293,
     "breadth": 0.0,
-    "ext20": -0.0409,
-    "rsi14": 35.4,
+    "ext20": -0.0607,
+    "rsi14": 31.0,
     "volRatio": 0.99,
-    "curDD": -0.2312,
+    "curDD": -0.2524,
     "penalty": 0,
-    "driver": -87
+    "driver": -92
    }
   },
   {
@@ -355,53 +355,53 @@
    "op": "op-hold",
    "opTxt": "중립",
    "warns": [],
-   "conf": 42,
-   "confBand": "낮음",
-   "score": 2,
+   "conf": 45,
+   "confBand": "보통",
+   "score": 12,
    "pts": [
-    "최근 6개월 +4.7% · S&P 500 대비 +4.8%p — 지수 상회 (12개월 +34.6%)",
+    "최근 6개월 +5.0% · S&P 500 대비 +9.7%p — 지수 상회 (12개월 +32.3%)",
     "구성 4종목 중 0개 50일선 위 · 0개 3개월 상승 — 폭 0%, 참여 제한적",
-    "52주 고점 대비 -11.2% · 20일 이격 -0.4% · 변동성 지수 대비 0.8배 — 종합 +2/100 (리스크 −0)"
+    "52주 고점 대비 -12.6% · 20일 이격 -1.8% · 변동성 지수 대비 0.8배 — 종합 +12/100 (리스크 −0)"
    ],
-   "perf": 0.0,
+   "perf": -1.83,
    "lead": {
-    "name": "엑슨모빌",
-    "pct": 0.0
+    "name": "코노코필립스",
+    "pct": -0.68
    },
    "picks": [
     {
      "name": "엑슨모빌",
-     "pct": 0.0
+     "pct": -1.41
     },
     {
      "name": "셰브론",
-     "pct": 0.0
+     "pct": -1.08
     },
     {
      "name": "코노코필립스",
-     "pct": 0.0
+     "pct": -0.68
     },
     {
      "name": "SLB",
-     "pct": 0.0
+     "pct": -4.16
     }
    ],
    "cat": {
-    "ti": "Current price of oil as of December 9, 2026",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9ETEdrLXBFbk5sNzdnVVdEblgyR1JJMzF0cm12Y2Itd3NwVWRLeFB3VHUzR1M1ZHNlRUM4a0dGWEtmRS1iUjZObFNjQXExYUwtWGFvOFBvVjJkX0tTZ2hFNGVR?oc=5",
+    "ti": "Current price of oil as of December 10, 2026",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB3NGFuVDAtcUNZTWYyNGl5SGxHRUM3ZWl5VmlCZkV6d2ttSEZkQWNtdzZMY0dNV1BpNUhtNkJvNmp1ZUh4Q2RSRVFoSHk2V3dBZ01YVEpYYkJNanNZclNkeC13?oc=5",
     "src": "Fortune",
-    "tm": "13시간 전"
+    "tm": "8시간 전"
    },
    "metrics": {
-    "r126": 0.0466,
-    "rs": 0.0479,
+    "r126": 0.0502,
+    "rs": 0.0973,
     "breadth": 0.0,
-    "ext20": -0.0039,
-    "rsi14": 45.7,
-    "volRatio": 0.79,
-    "curDD": -0.1117,
+    "ext20": -0.0178,
+    "rsi14": 40.9,
+    "volRatio": 0.76,
+    "curDD": -0.1256,
     "penalty": 0,
-    "driver": 2
+    "driver": 12
    }
   }
  ]
