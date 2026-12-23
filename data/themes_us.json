@@ -1,5 +1,5 @@
 {
- "_updated": "2026-12-22T22:48:24",
+ "_updated": "2026-12-23T04:34:41",
  "mkt": "us",
  "benchmark": "S&P 500",
  "riskOff": false,
@@ -15,53 +15,53 @@
    "warns": [
     "하락추세 가능 — 저가매수 아님"
    ],
-   "conf": 84,
-   "confBand": "높음",
-   "score": -90,
+   "conf": 64,
+   "confBand": "보통",
+   "score": -47,
    "pts": [
-    "최근 6개월 -13.9% · S&P 500 대비 -13.3%p — 지수 하회 (12개월 +30.2%)",
-    "구성 4종목 중 1개 50일선 위 · 1개 3개월 상승 — 폭 25%, 참여 제한적",
-    "52주 고점 대비 -25.4% · 20일 이격 +5.0% · 변동성 지수 대비 3.4배 — 종합 -90/100 (리스크 −10)"
+    "최근 6개월 -9.7% · S&P 500 대비 -9.5%p — 지수 하회 (12개월 +36.2%)",
+    "구성 4종목 중 2개 50일선 위 · 1개 3개월 상승 — 폭 38%, 참여 제한적",
+    "52주 고점 대비 -22.0% · 20일 이격 +10.0% · 변동성 지수 대비 3.0배 — 종합 -47/100 (리스크 −10)"
    ],
-   "perf": -4.04,
+   "perf": 0.42,
    "lead": {
     "name": "브로드컴",
-    "pct": -2.71
+    "pct": 2.24
    },
    "picks": [
     {
      "name": "엔비디아",
-     "pct": -4.6
+     "pct": 0.16
     },
     {
      "name": "브로드컴",
-     "pct": -2.71
+     "pct": 2.24
     },
     {
      "name": "AMD",
-     "pct": -5.8
+     "pct": -1.54
     },
     {
      "name": "TSMC",
-     "pct": -3.06
+     "pct": 0.84
     }
    ],
    "cat": {
     "ti": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
     "src": "Reuters",
-    "tm": "6시간 전"
+    "tm": "1시간 전"
    },
    "metrics": {
-    "r126": -0.1388,
-    "rs": -0.1334,
-    "breadth": 0.25,
-    "ext20": 0.0505,
-    "rsi14": 51.2,
-    "volRatio": 3.39,
-    "curDD": -0.2545,
+    "r126": -0.0972,
+    "rs": -0.095,
+    "breadth": 0.375,
+    "ext20": 0.0998,
+    "rsi14": 56.2,
+    "volRatio": 2.98,
+    "curDD": -0.2203,
     "penalty": 10,
-    "driver": -80
+    "driver": -37
    }
   },
   {
@@ -75,47 +75,47 @@
    "confBand": "높음",
    "score": 81,
    "pts": [
-    "최근 6개월 +23.0% · S&P 500 대비 +23.6%p — 지수 상회 (12개월 +0.6%)",
+    "최근 6개월 +21.2% · S&P 500 대비 +21.4%p — 지수 상회 (12개월 +0.5%)",
     "구성 4종목 중 2개 50일선 위 · 1개 3개월 상승 — 폭 38%, 참여 제한적",
-    "52주 고점 대비 -9.8% · 20일 이격 +6.8% · 변동성 지수 대비 1.5배 — 종합 +81/100 (리스크 −0)"
+    "52주 고점 대비 -10.0% · 20일 이격 +7.2% · 변동성 지수 대비 1.4배 — 종합 +81/100 (리스크 −0)"
    ],
-   "perf": 0.16,
+   "perf": 1.74,
    "lead": {
-    "name": "메타",
-    "pct": 1.32
+    "name": "알파벳",
+    "pct": 2.72
    },
    "picks": [
     {
      "name": "마이크로소프트",
-     "pct": 0.03
+     "pct": 1.46
     },
     {
      "name": "알파벳",
-     "pct": -0.08
+     "pct": 2.72
     },
     {
      "name": "메타",
-     "pct": 1.32
+     "pct": 1.41
     },
     {
      "name": "팔란티어",
-     "pct": -0.62
+     "pct": 1.36
     }
    ],
    "cat": {
-    "ti": "In an AI-centric work world, what’s next for Microsoft Office?",
-    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1ZjQXdBX3RHLTh0a0JyajhZWlZMb3JNZms1RVk4a0lEdmVUX0YxVFdIR2I3dGZ4cU9Wc3Z2SFB0VGpNSDVKcDkzLWZwN3BBS2JyQXdqMWgtUWtxSFh2OHdGb29kcmRBT094Um5GQllEb01WNzd5YXViSGJyUk1iYml2d1AyV2JvN2p1SzJyRVlXZWtq?oc=5",
-    "src": "GeekWire",
-    "tm": "6시간 전"
+    "ti": "Defending against a critical JSON.parse vulnerability in Node.js",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPR1k3Yk9ibGxLSlFUWTJzeU5HLUlQbjNIN1RNTjFObDFwcUlyTURZTlJoYlNFOGZpYUZISkZMQ3I3Z3Rkbi1sdl9FbnFWUjZDa0N6SFNCeEhlWUN4NkFGVVZQT3Z4R2VyeWJ0VWV5Zk9lWVZ5VUg3YWNSUlk0ZHgtb2lzcXl2Tjd6dnRMOVI4eWxSamh6SG9HOC1HMUpFckFJOHlpOG1oQzczbTYyVDM4eUk1QVpqWVpx?oc=5",
+    "src": "Microsoft",
+    "tm": "1시간 전"
    },
    "metrics": {
-    "r126": 0.2302,
-    "rs": 0.2356,
+    "r126": 0.2119,
+    "rs": 0.2141,
     "breadth": 0.375,
-    "ext20": 0.0681,
-    "rsi14": 62.4,
-    "volRatio": 1.47,
-    "curDD": -0.0981,
+    "ext20": 0.0718,
+    "rsi14": 62.1,
+    "volRatio": 1.37,
+    "curDD": -0.0997,
     "penalty": 0,
     "driver": 81
    }
@@ -129,53 +129,53 @@
    "warns": [
     "하락추세 가능 — 저가매수 아님"
    ],
-   "conf": 65,
+   "conf": 64,
    "confBand": "보통",
-   "score": -54,
+   "score": -42,
    "pts": [
-    "최근 6개월 -15.7% · S&P 500 대비 -15.1%p — 지수 하회 (12개월 -10.5%)",
-    "구성 4종목 중 3개 50일선 위 · 3개 3개월 상승 — 폭 75%, 참여 광범위",
-    "52주 고점 대비 -22.7% · 20일 이격 +8.9% · 변동성 지수 대비 2.3배 — 종합 -54/100 (리스크 −8)"
+    "최근 6개월 -13.3% · S&P 500 대비 -13.1%p — 지수 하회 (12개월 -9.2%)",
+    "구성 4종목 중 4개 50일선 위 · 3개 3개월 상승 — 폭 88%, 참여 광범위",
+    "52주 고점 대비 -21.6% · 20일 이격 +11.0% · 변동성 지수 대비 2.1배 — 종합 -42/100 (리스크 −7)"
    ],
-   "perf": -1.18,
+   "perf": 2.85,
    "lead": {
-    "name": "콘스텔레이션",
-    "pct": -0.33
+    "name": "비스트라",
+    "pct": 6.46
    },
    "picks": [
     {
      "name": "GE버노바",
-     "pct": -2.79
+     "pct": 0.55
     },
     {
      "name": "비스트라",
-     "pct": -0.46
+     "pct": 6.46
     },
     {
      "name": "콘스텔레이션",
-     "pct": -0.33
+     "pct": 2.58
     },
     {
      "name": "NRG에너지",
-     "pct": -1.16
+     "pct": 1.8
     }
    ],
    "cat": {
     "ti": "Texas approves Amazon-Vistra nuclear co-location deal",
     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbS1Ib292NzVhUHhJZmE2VFNuajFzVjdKN1lITWtaaUhfUFVEQV81TmJTSUF2aFVxQjR3UFRFZEVfWk14eUNpRklLcXNSV2JmbWlqNnZPazRVYUo1LUJWa0RSZERTWnhobGxjNnM3R01KNHREUk5fb0VfaFBveUpsVnlkMzFab3hiUDVsV0s1TmEtYjZfc3RhWjhn?oc=5",
     "src": "Utility Dive",
-    "tm": "6시간 전"
+    "tm": "12시간 전"
    },
    "metrics": {
-    "r126": -0.1568,
-    "rs": -0.1514,
-    "breadth": 0.75,
-    "ext20": 0.0885,
-    "rsi14": 59.4,
-    "volRatio": 2.35,
-    "curDD": -0.2269,
-    "penalty": 8,
-    "driver": -46
+    "r126": -0.133,
+    "rs": -0.1308,
+    "breadth": 0.875,
+    "ext20": 0.1096,
+    "rsi14": 61.7,
+    "volRatio": 2.08,
+    "curDD": -0.2162,
+    "penalty": 7,
+    "driver": -35
    }
   },
   {
@@ -185,53 +185,53 @@
    "op": "op-buy",
    "opTxt": "비중확대",
    "warns": [],
-   "conf": 98,
+   "conf": 96,
    "confBand": "높음",
-   "score": 93,
+   "score": 84,
    "pts": [
-    "최근 6개월 +15.4% · S&P 500 대비 +16.0%p — 지수 상회 (12개월 +12.1%)",
+    "최근 6개월 +12.3% · S&P 500 대비 +12.5%p — 지수 상회 (12개월 +10.9%)",
     "구성 4종목 중 4개 50일선 위 · 4개 3개월 상승 — 폭 100%, 참여 광범위",
-    "52주 고점 대비 -9.1% · 20일 이격 +2.1% · 변동성 지수 대비 1.0배 — 종합 +93/100 (리스크 −0)"
+    "52주 고점 대비 -10.0% · 20일 이격 +1.4% · 변동성 지수 대비 0.8배 — 종합 +84/100 (리스크 −0)"
    ],
-   "perf": 1.07,
+   "perf": 1.6,
    "lead": {
-    "name": "노스롭그루먼",
-    "pct": 1.86
+    "name": "제너럴다이내믹스",
+    "pct": 2.03
    },
    "picks": [
     {
      "name": "RTX",
-     "pct": 0.7
+     "pct": 1.84
     },
     {
      "name": "록히드마틴",
-     "pct": 0.81
+     "pct": 1.44
     },
     {
      "name": "노스롭그루먼",
-     "pct": 1.86
+     "pct": 1.1
     },
     {
      "name": "제너럴다이내믹스",
-     "pct": 0.91
+     "pct": 2.03
     }
    ],
    "cat": {
     "ti": "Israel’s Finance Minister Orders Review of Billions in Allegedly Unauthorized Defense Spending",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQVllem1sX285akVVQ3dmWHlYRENaQlBDai1CQ1NLR0JQOGhLZWNFYVJkMVotelFIVXBFSmpCWENlVDktUUhHZ21GaWwtbHc2WE11ZWpYT3Z5NG5Fd2djUGJrV2JBODFiY0tjTndTX2poRnpZYTB0MzV1OEpaUnRmTUpzQjJBUjBtR2JrZWZZY0oyX1JrS1VYOE8yRG14NEstR3dpVGV5dDVZaHA4TUlJVGliZVpOTUFrZWdXRFhwZkpWLUkzS0h1Zw?oc=5",
     "src": "The Media Line",
-    "tm": "3시간 전"
+    "tm": "9시간 전"
    },
    "metrics": {
-    "r126": 0.1544,
-    "rs": 0.1598,
+    "r126": 0.123,
+    "rs": 0.1253,
     "breadth": 1.0,
-    "ext20": 0.0205,
-    "rsi14": 59.3,
-    "volRatio": 1.02,
-    "curDD": -0.0905,
+    "ext20": 0.0135,
+    "rsi14": 56.6,
+    "volRatio": 0.82,
+    "curDD": -0.0999,
     "penalty": 0,
-    "driver": 93
+    "driver": 84
    }
   },
   {
@@ -240,54 +240,56 @@
    "thesis": "GLP-1 시장 확대와 대형 M&A가 파이프라인 가치를 재산정",
    "op": "op-hold",
    "opTxt": "중립",
-   "warns": [],
-   "conf": 48,
-   "confBand": "보통",
-   "score": 3,
-   "pts": [
-    "최근 6개월 +1.6% · S&P 500 대비 +2.1%p — 지수 상회 (12개월 +7.6%)",
-    "구성 4종목 중 0개 50일선 위 · 3개 3개월 상승 — 폭 38%, 참여 제한적",
-    "52주 고점 대비 -8.4% · 20일 이격 -2.3% · 변동성 지수 대비 0.8배 — 종합 +3/100 (리스크 −0)"
+   "warns": [
+    "참고용 · 저신뢰"
    ],
-   "perf": 0.29,
+   "conf": 26,
+   "confBand": "낮음",
+   "score": -2,
+   "pts": [
+    "최근 6개월 +1.3% · S&P 500 대비 +1.6%p — 시장 수준 (12개월 +7.4%)",
+    "구성 4종목 중 0개 50일선 위 · 2개 3개월 상승 — 폭 25%, 참여 제한적",
+    "52주 고점 대비 -8.6% · 20일 이격 -2.5% · 변동성 지수 대비 0.7배 — 종합 -2/100 (리스크 −0)"
+   ],
+   "perf": 0.06,
    "lead": {
-    "name": "노보노디스크",
-    "pct": 1.65
+    "name": "애브비",
+    "pct": 0.76
    },
    "picks": [
     {
      "name": "일라이릴리",
-     "pct": 0.55
+     "pct": -0.04
     },
     {
      "name": "노보노디스크",
-     "pct": 1.65
+     "pct": -0.91
     },
     {
      "name": "유나이티드헬스",
-     "pct": -1.32
+     "pct": 0.42
     },
     {
      "name": "애브비",
-     "pct": 0.29
+     "pct": 0.76
     }
    ],
    "cat": {
-    "ti": "Novo gets US approval for next-gen obesity drug in race with Lilly",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5",
-    "src": "Reuters",
-    "tm": "4일 전"
+    "ti": "Should Oral GLP 1 Approval Require Action From Eli Lilly (LLY) Investors?",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUFVBYk5JV2hpdzZCWTBhVHc2Vmg5anUtRldIc3hQcXdVZmZNdFh4ODFLSl9LVktUM3k2TlBDdkNxQU9Fakl3a3c3cko4dTZyZWd3cFo4OVNfbEl2NlpRUDY2Q0hfRTJPOUVFT0dNQTdxWFJMeGtOR21fYTZPQnYxaklYZWNfcktyZDZIR2FKT1NTQQ?oc=5",
+    "src": "Yahoo Finance",
+    "tm": "2시간 전"
    },
    "metrics": {
-    "r126": 0.0157,
-    "rs": 0.0211,
-    "breadth": 0.375,
-    "ext20": -0.0233,
-    "rsi14": 39.9,
-    "volRatio": 0.85,
-    "curDD": -0.084,
+    "r126": 0.0135,
+    "rs": 0.0157,
+    "breadth": 0.25,
+    "ext20": -0.0255,
+    "rsi14": 38.9,
+    "volRatio": 0.68,
+    "curDD": -0.0857,
     "penalty": 0,
-    "driver": 3
+    "driver": -2
    }
   },
   {
@@ -301,51 +303,51 @@
    ],
    "conf": 85,
    "confBand": "높음",
-   "score": -99,
+   "score": -100,
    "pts": [
-    "최근 6개월 -19.4% · S&P 500 대비 -18.8%p — 지수 하회 (12개월 -9.8%)",
+    "최근 6개월 -20.0% · S&P 500 대비 -19.8%p — 지수 하회 (12개월 -9.4%)",
     "구성 4종목 중 0개 50일선 위 · 0개 3개월 상승 — 폭 0%, 참여 제한적",
-    "52주 고점 대비 -23.5% · 20일 이격 -0.4% · 변동성 지수 대비 1.1배 — 종합 -99/100 (리스크 −0)"
+    "52주 고점 대비 -23.1% · 20일 이격 -0.1% · 변동성 지수 대비 1.0배 — 종합 -100/100 (리스크 −0)"
    ],
-   "perf": -0.51,
+   "perf": 0.28,
    "lead": {
-    "name": "JP모건",
-    "pct": 0.51
+    "name": "뱅크오브아메리카",
+    "pct": 0.73
    },
    "picks": [
     {
      "name": "JP모건",
-     "pct": 0.51
+     "pct": 0.56
     },
     {
      "name": "골드만삭스",
-     "pct": -1.12
+     "pct": -0.27
     },
     {
      "name": "뱅크오브아메리카",
-     "pct": -0.79
+     "pct": 0.73
     },
     {
      "name": "모건스탠리",
-     "pct": -0.66
+     "pct": 0.11
     }
    ],
    "cat": {
-    "ti": "Interest Rate Outlook and the Effects on U.S. Sectors",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZFZTZ3JjZ1lKLVNnZ1lFYjRrQ3N1TTlhc2pFZmJEd29BU1pfOWJ3SUlLWFNlRTZjSE5YcDRvSEVidHFaYlNsT2xPWm5mSTQxazZrTTd4RkdBRWlWcHYxMmtrQUVGX0VkVnBVMUJtRjZBN3JYMTV1MEY3NlBHRzNlUWxUN3RDMFl2WC1ZczJJQXFXMGFxTnhOZw?oc=5",
-    "src": "J.P. Morgan",
-    "tm": "29일 전"
+    "ti": "The Fed Is “Playing With Fire” with Rate Hikes. Bank of America and JPMorgan Are Closest to the Flames",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTWFJUVFtU2VOSHVrN1dENm1FWTZYSnBnQTZ4aDFlR3ZRWGZLMGMxRzVrY0V0X3Bad3I1NXpwQ0lXR0VuaVgxRnpGUkViUTBLeUxfZDRySDVUQXM3UHE0QXYydWZTcUw0WklvQTBpcENqQ0duZkhaS1hSdHBkY1EzSERUQk84Tk5TeUVfS3BPLVJOQ2xSdkZJ?oc=5",
+    "src": "Yahoo Finance",
+    "tm": "3일 전"
    },
    "metrics": {
-    "r126": -0.1938,
-    "rs": -0.1883,
+    "r126": -0.2003,
+    "rs": -0.1981,
     "breadth": 0.0,
-    "ext20": -0.0043,
-    "rsi14": 44.4,
-    "volRatio": 1.09,
-    "curDD": -0.2352,
+    "ext20": -0.0006,
+    "rsi14": 45.7,
+    "volRatio": 0.96,
+    "curDD": -0.2313,
     "penalty": 0,
-    "driver": -99
+    "driver": -100
    }
   },
   {
@@ -355,53 +357,53 @@
    "op": "op-buy",
    "opTxt": "비중확대",
    "warns": [],
-   "conf": 57,
+   "conf": 53,
    "confBand": "보통",
-   "score": 46,
+   "score": 30,
    "pts": [
-    "최근 6개월 +15.5% · S&P 500 대비 +16.1%p — 지수 상회 (12개월 +34.6%)",
+    "최근 6개월 +10.7% · S&P 500 대비 +10.9%p — 지수 상회 (12개월 +32.2%)",
     "구성 4종목 중 0개 50일선 위 · 2개 3개월 상승 — 폭 25%, 참여 제한적",
-    "52주 고점 대비 -13.2% · 20일 이격 +0.5% · 변동성 지수 대비 1.4배 — 종합 +46/100 (리스크 −0)"
+    "52주 고점 대비 -14.7% · 20일 이격 -1.2% · 변동성 지수 대비 1.1배 — 종합 +30/100 (리스크 −0)"
    ],
-   "perf": 1.75,
+   "perf": 1.74,
    "lead": {
-    "name": "코노코필립스",
-    "pct": 2.17
+    "name": "SLB",
+    "pct": 2.1
    },
    "picks": [
     {
      "name": "엑슨모빌",
-     "pct": 1.78
+     "pct": 1.03
     },
     {
      "name": "셰브론",
-     "pct": 1.96
+     "pct": 1.85
     },
     {
      "name": "코노코필립스",
-     "pct": 2.17
+     "pct": 1.97
     },
     {
      "name": "SLB",
-     "pct": 1.11
+     "pct": 2.1
     }
    ],
    "cat": {
     "ti": "Oil Prices Rise as Middle East Shipping Risks Escalate",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOE95TlZNZHJDdm1xUEZ5YW1NeXJyQ05Da2NDNmtOTkRGWm91aHpYdGxnRkh0bGlIS3pGaEFDcVloUUE2RDlUVnFDTW44T1ZleC1jT2FDYldjZl9WaFJqNEx2VlAyYTdJQ0doWTZxekJHRVFUVnR5b3JYMHBOZlJ5Nnp5d2dBR01xVTlYR1hjNFZMaEZpRnV4NmtWQjNlZjVEblFLYjluTm9yNzhkaXJ4NzR1aGwwZmIxMlpQNA?oc=5",
     "src": "WSJ",
-    "tm": "2시간 전"
+    "tm": "8시간 전"
    },
    "metrics": {
-    "r126": 0.1553,
-    "rs": 0.1608,
+    "r126": 0.1072,
+    "rs": 0.1094,
     "breadth": 0.25,
-    "ext20": 0.0053,
-    "rsi14": 50.4,
-    "volRatio": 1.45,
-    "curDD": -0.132,
+    "ext20": -0.0117,
+    "rsi14": 46.1,
+    "volRatio": 1.13,
+    "curDD": -0.1472,
     "penalty": 0,
-    "driver": 46
+    "driver": 30
    }
   }
  ]
