@@ -1,5 +1,5 @@
 {
- "_updated": "2026-12-23T22:36:52",
+ "_updated": "2026-12-24T04:42:24",
  "mkt": "us",
  "benchmark": "S&P 500",
  "riskOff": false,
@@ -15,53 +15,53 @@
    "warns": [
     "하락추세 가능 — 저가매수 아님"
    ],
-   "conf": 82,
+   "conf": 83,
    "confBand": "높음",
-   "score": -84,
+   "score": -81,
    "pts": [
-    "최근 6개월 -11.8% · S&P 500 대비 -12.1%p — 지수 하회 (12개월 +33.2%)",
-    "구성 4종목 중 1개 50일선 위 · 1개 3개월 상승 — 폭 25%, 참여 제한적",
-    "52주 고점 대비 -23.6% · 20일 이격 +7.5% · 변동성 지수 대비 3.3배 — 종합 -84/100 (리스크 −10)"
+    "최근 6개월 -12.0% · S&P 500 대비 -12.3%p — 지수 하회 (12개월 +33.2%)",
+    "구성 4종목 중 2개 50일선 위 · 1개 3개월 상승 — 폭 38%, 참여 제한적",
+    "52주 고점 대비 -23.6% · 20일 이격 +7.0% · 변동성 지수 대비 3.2배 — 종합 -81/100 (리스크 −10)"
    ],
-   "perf": -1.55,
+   "perf": 2.61,
    "lead": {
-    "name": "브로드컴",
-    "pct": -0.04
+    "name": "엔비디아",
+    "pct": 4.36
    },
    "picks": [
     {
      "name": "엔비디아",
-     "pct": -0.45
+     "pct": 4.36
     },
     {
      "name": "브로드컴",
-     "pct": -0.04
+     "pct": 2.75
     },
     {
      "name": "AMD",
-     "pct": -3.43
+     "pct": 2.52
     },
     {
      "name": "TSMC",
-     "pct": -2.29
+     "pct": 0.8
     }
    ],
    "cat": {
     "ti": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRGdSTVY2NGhVS3BnYUFNSnpPT3dfY3hRUU5JcVRCWFB1OVZtd2JCbGVmN1lOUWhiXy0yLTN3Rnd3eV80eFJrdU1sMGNRNURNSVVkdll5R2tua3F6V3h3N0xvbFZtXzZMSG8xQ3BJUzJsQnk4LU1QMWRfN3p0cDdaR2NVNlctamZ1RHBxTExIVnlSTzJva1lyY3Z6WjZ3UXRqQXp2Sk9TcC0zYkxCYXNKYWlSUVQ?oc=5",
     "src": "The Guardian",
-    "tm": "4시간 전"
+    "tm": "10시간 전"
    },
    "metrics": {
-    "r126": -0.1179,
-    "rs": -0.1207,
-    "breadth": 0.25,
-    "ext20": 0.0747,
-    "rsi14": 53.7,
-    "volRatio": 3.33,
+    "r126": -0.12,
+    "rs": -0.1228,
+    "breadth": 0.375,
+    "ext20": 0.0701,
+    "rsi14": 53.6,
+    "volRatio": 3.19,
     "curDD": -0.2365,
     "penalty": 10,
-    "driver": -74
+    "driver": -71
    }
   },
   {
@@ -75,47 +75,47 @@
    "confBand": "높음",
    "score": 81,
    "pts": [
-    "최근 6개월 +23.3% · S&P 500 대비 +23.0%p — 지수 상회 (12개월 +0.7%)",
+    "최근 6개월 +26.3% · S&P 500 대비 +26.0%p — 지수 상회 (12개월 +0.5%)",
     "구성 4종목 중 2개 50일선 위 · 1개 3개월 상승 — 폭 38%, 참여 제한적",
-    "52주 고점 대비 -9.6% · 20일 이격 +7.0% · 변동성 지수 대비 1.5배 — 종합 +81/100 (리스크 −0)"
+    "52주 고점 대비 -9.8% · 20일 이격 +6.3% · 변동성 지수 대비 1.5배 — 종합 +81/100 (리스크 −0)"
    ],
-   "perf": 0.38,
+   "perf": 0.03,
    "lead": {
-    "name": "메타",
-    "pct": 1.07
+    "name": "마이크로소프트",
+    "pct": 0.28
    },
    "picks": [
     {
      "name": "마이크로소프트",
-     "pct": 0.32
+     "pct": 0.28
     },
     {
      "name": "알파벳",
-     "pct": -0.26
+     "pct": -0.17
     },
     {
      "name": "메타",
-     "pct": 1.07
+     "pct": 0.0
     },
     {
      "name": "팔란티어",
-     "pct": 0.38
+     "pct": 0.0
     }
    ],
    "cat": {
-    "ti": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRm50ZFJ4bWl5X3FvdHE0UXZDU2J1M0FIcDhGcXBEMzZzUzJnSlFLUmp0Umd0TFNaRlpuWlhKeV96aUU1YzAxSXhkMElRcU40anJFNnZiMml0OEJSY044QkRWUk4xRXlvSUZCOTVzWmtPc0o3bUVtNU5xYk9uaE9YdDhoaw?oc=5",
-    "src": "The Hacker News",
-    "tm": "7시간 전"
+    "ti": "Waukesha police use new AI software to solve crimes, help students",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeDNQRzh1a1lSTlJLWThabDc0WEdfNENXNXIxYlBjWXVPY0VjTHRfekNGOVZXOC01dDluekgxM25uR1hmVFFGMkREb1diV3BPM1EwNEZXU1pQekVPMmZDUFRuV2RFWXUyckRCcWNMclR2cnNLWjhDUS1KOVNzM09IMzd0RzFtZVl0S0Nfb0FIMUfSAZYBQVVfeXFMTW1WZl9ZR25WYjNBRUdOWlpRejBJOUZXVkdvUGRXVC1JcU16cU5SMWJMMTZBUEMzeU5wYnlRYjdSVl9lZWVxbTBXQnA3RlFHQ1RUM1lIT0lORHRNelFzRFpSYjR0aDZPZGhjUlpRNEVNSEZLMDVvLVNwbWFSUm1CaGxOWWZrdjBxT0F1LWdsQVczN1c2RTJR?oc=5",
+    "src": "FOX6 News Milwaukee",
+    "tm": "5시간 전"
    },
    "metrics": {
-    "r126": 0.2327,
-    "rs": 0.23,
+    "r126": 0.2632,
+    "rs": 0.2603,
     "breadth": 0.375,
-    "ext20": 0.0703,
-    "rsi14": 62.8,
+    "ext20": 0.0627,
+    "rsi14": 62.5,
     "volRatio": 1.47,
-    "curDD": -0.0961,
+    "curDD": -0.0979,
     "penalty": 0,
     "driver": 81
    }
@@ -131,33 +131,33 @@
    ],
    "conf": 65,
    "confBand": "보통",
-   "score": -49,
+   "score": -56,
    "pts": [
-    "최근 6개월 -14.9% · S&P 500 대비 -15.2%p — 지수 하회 (12개월 -10.4%)",
-    "구성 4종목 중 4개 50일선 위 · 3개 3개월 상승 — 폭 88%, 참여 광범위",
-    "52주 고점 대비 -21.9% · 20일 이격 +9.8% · 변동성 지수 대비 2.3배 — 종합 -49/100 (리스크 −8)"
+    "최근 6개월 -17.6% · S&P 500 대비 -17.8%p — 지수 하회 (12개월 -11.0%)",
+    "구성 4종목 중 3개 50일선 위 · 3개 3개월 상승 — 폭 75%, 참여 광범위",
+    "52주 고점 대비 -22.5% · 20일 이격 +8.2% · 변동성 지수 대비 2.2배 — 종합 -56/100 (리스크 −7)"
    ],
-   "perf": -0.37,
+   "perf": 0.22,
    "lead": {
-    "name": "콘스텔레이션",
-    "pct": 0.33
+    "name": "NRG에너지",
+    "pct": 0.9
    },
    "picks": [
     {
      "name": "GE버노바",
-     "pct": -0.9
+     "pct": 0.0
     },
     {
      "name": "비스트라",
-     "pct": -0.66
+     "pct": 0.0
     },
     {
      "name": "콘스텔레이션",
-     "pct": 0.33
+     "pct": 0.0
     },
     {
      "name": "NRG에너지",
-     "pct": -0.27
+     "pct": 0.9
     }
    ],
    "cat": {
@@ -167,15 +167,15 @@
     "tm": "1일 전"
    },
    "metrics": {
-    "r126": -0.1488,
-    "rs": -0.1515,
-    "breadth": 0.875,
-    "ext20": 0.0981,
-    "rsi14": 60.9,
-    "volRatio": 2.34,
-    "curDD": -0.2194,
-    "penalty": 8,
-    "driver": -41
+    "r126": -0.1755,
+    "rs": -0.1784,
+    "breadth": 0.75,
+    "ext20": 0.0823,
+    "rsi14": 59.6,
+    "volRatio": 2.19,
+    "curDD": -0.2252,
+    "penalty": 7,
+    "driver": -49
    }
   },
   {
@@ -187,33 +187,33 @@
    "warns": [],
    "conf": 98,
    "confBand": "높음",
-   "score": 94,
+   "score": 93,
    "pts": [
-    "최근 6개월 +16.2% · S&P 500 대비 +15.9%p — 지수 상회 (12개월 +12.3%)",
+    "최근 6개월 +15.3% · S&P 500 대비 +15.0%p — 지수 상회 (12개월 +12.3%)",
     "구성 4종목 중 4개 50일선 위 · 4개 3개월 상승 — 폭 100%, 참여 광범위",
-    "52주 고점 대비 -8.4% · 20일 이격 +2.7% · 변동성 지수 대비 1.0배 — 종합 +94/100 (리스크 −0)"
+    "52주 고점 대비 -8.4% · 20일 이격 +2.4% · 변동성 지수 대비 1.0배 — 종합 +93/100 (리스크 −0)"
    ],
-   "perf": 1.73,
+   "perf": 0.65,
    "lead": {
-    "name": "노스롭그루먼",
-    "pct": 2.08
+    "name": "RTX",
+    "pct": 1.23
    },
    "picks": [
     {
      "name": "RTX",
-     "pct": 1.94
+     "pct": 1.23
     },
     {
      "name": "록히드마틴",
-     "pct": 1.76
+     "pct": 0.95
     },
     {
      "name": "노스롭그루먼",
-     "pct": 2.08
+     "pct": 0.21
     },
     {
      "name": "제너럴다이내믹스",
-     "pct": 1.14
+     "pct": 0.23
     }
    ],
    "cat": {
@@ -223,15 +223,15 @@
     "tm": "1일 전"
    },
    "metrics": {
-    "r126": 0.1621,
-    "rs": 0.1594,
+    "r126": 0.153,
+    "rs": 0.1502,
     "breadth": 1.0,
-    "ext20": 0.0271,
-    "rsi14": 60.9,
-    "volRatio": 1.04,
+    "ext20": 0.0242,
+    "rsi14": 61.0,
+    "volRatio": 1.0,
     "curDD": -0.0844,
     "penalty": 0,
-    "driver": 94
+    "driver": 93
    }
   },
   {
@@ -240,54 +240,56 @@
    "thesis": "GLP-1 시장 확대와 대형 M&A가 파이프라인 가치를 재산정",
    "op": "op-hold",
    "opTxt": "중립",
-   "warns": [],
-   "conf": 51,
-   "confBand": "보통",
-   "score": 8,
-   "pts": [
-    "최근 6개월 +2.5% · S&P 500 대비 +2.2%p — 지수 상회 (12개월 +7.6%)",
-    "구성 4종목 중 1개 50일선 위 · 3개 3개월 상승 — 폭 50%, 참여 보통",
-    "52주 고점 대비 -7.6% · 20일 이격 -1.6% · 변동성 지수 대비 0.9배 — 종합 +8/100 (리스크 −0)"
+   "warns": [
+    "참고용 · 저신뢰"
    ],
-   "perf": 1.15,
+   "conf": 28,
+   "confBand": "낮음",
+   "score": -3,
+   "pts": [
+    "최근 6개월 +0.3% · S&P 500 대비 +0.0%p — 시장 수준 (12개월 +7.3%)",
+    "구성 4종목 중 0개 50일선 위 · 3개 3개월 상승 — 폭 38%, 참여 제한적",
+    "52주 고점 대비 -7.9% · 20일 이격 -1.6% · 변동성 지수 대비 0.7배 — 종합 -3/100 (리스크 −0)"
+   ],
+   "perf": 0.63,
    "lead": {
     "name": "노보노디스크",
-    "pct": 2.99
+    "pct": 1.32
    },
    "picks": [
     {
      "name": "일라이릴리",
-     "pct": 1.12
+     "pct": 0.57
     },
     {
      "name": "노보노디스크",
-     "pct": 2.99
+     "pct": 1.32
     },
     {
      "name": "유나이티드헬스",
-     "pct": -0.69
+     "pct": 0.64
     },
     {
      "name": "애브비",
-     "pct": 1.19
+     "pct": 0.0
     }
    ],
    "cat": {
     "ti": "As Novo, Lilly launched oral GLP-1s in 2026, doctors' obesity preferences have evolved: Spherix",
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeU1HRGlzNG9PYXdhT0ZxYVR6cXF2QTB1MTB2TjVXWlR4M1ZRX2dUVm4tNGFFNEtTczhJZHg3Z2dfU2tXc2tINEpmY0JLV3lQMnppRV92eTZBQUVRNUhsVzMweU8wZWMwdnYwZV93UC10UjN1TTh0N2gzbmxQcHVMbTEwNkxsbHJSbEtHZy1tUW1vTm1GMlh3MVhscmg0RURuR29Ea281Q1hKTGRIZXkyMUxrQUpaUU5nQUhINlJ3?oc=5",
     "src": "Fierce Pharma",
-    "tm": "10시간 전"
+    "tm": "16시간 전"
    },
    "metrics": {
-    "r126": 0.0246,
-    "rs": 0.0219,
-    "breadth": 0.5,
-    "ext20": -0.0158,
-    "rsi14": 43.7,
-    "volRatio": 0.87,
-    "curDD": -0.0765,
+    "r126": 0.003,
+    "rs": 0.0001,
+    "breadth": 0.375,
+    "ext20": -0.0164,
+    "rsi14": 42.7,
+    "volRatio": 0.66,
+    "curDD": -0.0789,
     "penalty": 0,
-    "driver": 8
+    "driver": -3
    }
   },
   {
@@ -299,53 +301,53 @@
    "warns": [
     "하락추세 가능 — 저가매수 아님"
    ],
-   "conf": 84,
+   "conf": 85,
    "confBand": "높음",
-   "score": -98,
+   "score": -99,
    "pts": [
-    "최근 6개월 -19.0% · S&P 500 대비 -19.2%p — 지수 하회 (12개월 -10.2%)",
+    "최근 6개월 -19.1% · S&P 500 대비 -19.4%p — 지수 하회 (12개월 -10.2%)",
     "구성 4종목 중 0개 50일선 위 · 0개 3개월 상승 — 폭 0%, 참여 제한적",
-    "52주 고점 대비 -23.1% · 20일 이격 +0.0% · 변동성 지수 대비 1.1배 — 종합 -98/100 (리스크 −0)"
+    "52주 고점 대비 -23.1% · 20일 이격 +0.1% · 변동성 지수 대비 1.1배 — 종합 -99/100 (리스크 −0)"
    ],
-   "perf": -0.01,
+   "perf": 0.51,
    "lead": {
-    "name": "JP모건",
-    "pct": 1.0
+    "name": "뱅크오브아메리카",
+    "pct": 0.77
    },
    "picks": [
     {
      "name": "JP모건",
-     "pct": 1.0
+     "pct": 0.48
     },
     {
      "name": "골드만삭스",
-     "pct": -0.62
+     "pct": 0.51
     },
     {
      "name": "뱅크오브아메리카",
-     "pct": -0.02
+     "pct": 0.77
     },
     {
      "name": "모건스탠리",
-     "pct": -0.4
+     "pct": 0.26
     }
    ],
    "cat": {
-    "ti": "The Fed Is “Playing With Fire” with Rate Hikes. Bank of America and JPMorgan Are Closest to the Flames",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTWFJUVFtU2VOSHVrN1dENm1FWTZYSnBnQTZ4aDFlR3ZRWGZLMGMxRzVrY0V0X3Bad3I1NXpwQ0lXR0VuaVgxRnpGUkViUTBLeUxfZDRySDVUQXM3UHE0QXYydWZTcUw0WklvQTBpcENqQ0duZkhaS1hSdHBkY1EzSERUQk84Tk5TeUVfS3BPLVJOQ2xSdkZJ?oc=5",
-    "src": "Yahoo Finance",
-    "tm": "4일 전"
+    "ti": "Best high-yield savings account rates of December 2026",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTWIwR3RHT2dqamxiT3hSdDBSc0hOenhqbU9lR3hlRDlPYmtxalBjXzFGQ0RnXzkydEFpRmJMWTdnSEtPWkpQbWFUNHg5WmNqS0JHVE52YV8xWmVKRXZFX1ByRDE1TF9SNDVkNDFZTWNQMmJYS1ByYjNrLUxfUU1jSA?oc=5",
+    "src": "CBS News",
+    "tm": "13시간 전"
    },
    "metrics": {
-    "r126": -0.1897,
-    "rs": -0.1925,
+    "r126": -0.191,
+    "rs": -0.1938,
     "breadth": 0.0,
-    "ext20": 0.0004,
-    "rsi14": 45.7,
-    "volRatio": 1.09,
+    "ext20": 0.0014,
+    "rsi14": 46.0,
+    "volRatio": 1.08,
     "curDD": -0.2313,
     "penalty": 0,
-    "driver": -98
+    "driver": -99
    }
   },
   {
@@ -357,51 +359,51 @@
    "warns": [],
    "conf": 57,
    "confBand": "보통",
-   "score": 46,
+   "score": 45,
    "pts": [
-    "최근 6개월 +15.7% · S&P 500 대비 +15.5%p — 지수 상회 (12개월 +35.4%)",
+    "최근 6개월 +15.1% · S&P 500 대비 +14.8%p — 지수 상회 (12개월 +35.4%)",
     "구성 4종목 중 0개 50일선 위 · 2개 3개월 상승 — 폭 25%, 참여 제한적",
-    "52주 고점 대비 -13.0% · 20일 이격 +0.7% · 변동성 지수 대비 1.5배 — 종합 +46/100 (리스크 −0)"
+    "52주 고점 대비 -13.0% · 20일 이격 +0.7% · 변동성 지수 대비 1.4배 — 종합 +45/100 (리스크 −0)"
    ],
-   "perf": 1.95,
+   "perf": 0.19,
    "lead": {
-    "name": "코노코필립스",
-    "pct": 2.27
+    "name": "엑슨모빌",
+    "pct": 0.32
    },
    "picks": [
     {
      "name": "엑슨모빌",
-     "pct": 2.1
+     "pct": 0.32
     },
     {
      "name": "셰브론",
-     "pct": 2.06
+     "pct": 0.1
     },
     {
      "name": "코노코필립스",
-     "pct": 2.27
+     "pct": 0.1
     },
     {
      "name": "SLB",
-     "pct": 1.35
+     "pct": 0.24
     }
    ],
    "cat": {
     "ti": "Oil price falls after Trump says no immediate plans for strikes on Iran",
     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPak1qRkNiY2VGWE5YV0FuNzE5Y3M4dUlKNmxsQXpTa1phajhjRk1hN09BZFVTOVZyRGlYSFE5TGdhaEs2VGpwNWFyTndHaXZYSHp0c3prN2pqR1M4MC1nLWtNZ3dMeHo4SDRMM196QXowNTIyZEdFZGVrTk0zWDB5MmVXVkRKbm5MWktHbDBxNXZSUWRZNGlxOGVvTQ?oc=5",
     "src": "The Guardian",
-    "tm": "3시간 전"
+    "tm": "9시간 전"
    },
    "metrics": {
-    "r126": 0.1575,
-    "rs": 0.1547,
+    "r126": 0.151,
+    "rs": 0.1481,
     "breadth": 0.25,
-    "ext20": 0.0071,
+    "ext20": 0.0072,
     "rsi14": 50.8,
-    "volRatio": 1.46,
+    "volRatio": 1.42,
     "curDD": -0.1304,
     "penalty": 0,
-    "driver": 46
+    "driver": 45
    }
   }
  ]
