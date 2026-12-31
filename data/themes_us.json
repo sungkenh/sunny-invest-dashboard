@@ -1,5 +1,5 @@
 {
- "_updated": "2026-12-31T13:51:43",
+ "_updated": "2026-12-31T23:07:28",
  "mkt": "us",
  "benchmark": "S&P 500",
  "riskOff": false,
@@ -15,53 +15,53 @@
    "warns": [
     "하락추세 가능 — 저가매수 아님"
    ],
-   "conf": 84,
+   "conf": 82,
    "confBand": "높음",
-   "score": -91,
+   "score": -84,
    "pts": [
-    "최근 6개월 -14.9% · S&P 500 대비 -12.9%p — 지수 하회 (12개월 +30.1%)",
+    "최근 6개월 -13.4% · S&P 500 대비 -10.5%p — 지수 하회 (12개월 +24.4%)",
     "구성 4종목 중 1개 50일선 위 · 1개 3개월 상승 — 폭 25%, 참여 제한적",
-    "52주 고점 대비 -25.6% · 20일 이격 +2.9% · 변동성 지수 대비 3.1배 — 종합 -91/100 (리스크 −10)"
+    "52주 고점 대비 -26.4% · 20일 이격 +1.6% · 변동성 지수 대비 3.1배 — 종합 -84/100 (리스크 −10)"
    ],
-   "perf": -1.18,
+   "perf": -1.29,
    "lead": {
     "name": "TSMC",
-    "pct": -0.35
+    "pct": -0.67
    },
    "picks": [
     {
      "name": "엔비디아",
-     "pct": -2.46
+     "pct": -1.33
     },
     {
      "name": "브로드컴",
-     "pct": -1.08
+     "pct": -1.74
     },
     {
      "name": "AMD",
-     "pct": -0.82
+     "pct": -1.41
     },
     {
      "name": "TSMC",
-     "pct": -0.35
+     "pct": -0.67
     }
    ],
    "cat": {
     "ti": "Beyond Nvidia: AI Chip Competition Is Rewriting Memory Demand",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbVBGcWpCamRycUJ2Q2ZkeW9tNWk4SHMzcE0tWUZoN2M5ckVlVDV6Rm1DdDJ6NTFxZU9pM1lQcHdtSkRCaExSN1VfcXlJT1F2TG05RFNoRy1GMjRLbklZX0JQWjM0eFdsdzRvSjNIbmQtVVlTblZ4bnlXN0UwaEZVbQ?oc=5",
     "src": "Dr. Robert Castellano's Semiconductor Deep Dive Newsletter",
-    "tm": "11시간 전"
+    "tm": "20시간 전"
    },
    "metrics": {
-    "r126": -0.1491,
-    "rs": -0.1288,
+    "r126": -0.1339,
+    "rs": -0.1049,
     "breadth": 0.25,
-    "ext20": 0.0294,
-    "rsi14": 50.3,
-    "volRatio": 3.1,
-    "curDD": -0.2555,
+    "ext20": 0.0164,
+    "rsi14": 48.7,
+    "volRatio": 3.05,
+    "curDD": -0.2644,
     "penalty": 10,
-    "driver": -81
+    "driver": -74
    }
   },
   {
@@ -75,47 +75,47 @@
    "confBand": "높음",
    "score": 74,
    "pts": [
-    "최근 6개월 +15.0% · S&P 500 대비 +17.1%p — 지수 상회 (12개월 +3.1%)",
+    "최근 6개월 +15.4% · S&P 500 대비 +18.3%p — 지수 상회 (12개월 +4.9%)",
     "구성 4종목 중 2개 50일선 위 · 1개 3개월 상승 — 폭 38%, 참여 제한적",
-    "52주 고점 대비 -10.0% · 20일 이격 +4.2% · 변동성 지수 대비 1.5배 — 종합 +74/100 (리스크 −0)"
+    "52주 고점 대비 -10.5% · 20일 이격 +3.3% · 변동성 지수 대비 1.5배 — 종합 +74/100 (리스크 −0)"
    ],
-   "perf": -0.35,
+   "perf": -0.69,
    "lead": {
-    "name": "팔란티어",
-    "pct": 2.11
+    "name": "알파벳",
+    "pct": -0.28
    },
    "picks": [
     {
      "name": "마이크로소프트",
-     "pct": 0.07
+     "pct": -1.05
     },
     {
      "name": "알파벳",
-     "pct": -1.23
+     "pct": -0.28
     },
     {
      "name": "메타",
-     "pct": -2.34
+     "pct": -0.29
     },
     {
      "name": "팔란티어",
-     "pct": 2.11
+     "pct": -1.12
     }
    ],
    "cat": {
-    "ti": "Palantir vs. Snowflake: Which Is the Better AI Software Stock to Own for 2027?",
-    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTjhINzkzTnRCcXc3M0tWSnlZRGZKbFdBVVl0UHFBTEVMaTZLeWNYQ01jYXQxUUVvNzQ2UDFIOXNiajJDalVZTW1PS20zS1NaUlZvRUlpSFFQN3RwQlY2T09yblA4NFh3U285N0lJZ1B1S09VMXhzdWxmZmU1QmgwWS1XNE5NdHZiQ2Rza3FLa0Y2ZW80VHhuYw?oc=5",
-    "src": "Nasdaq",
-    "tm": "3시간 전"
+    "ti": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaW5hQjR4aW5UTWc4ak5pVTdrSDVXak16ZnNyNjNYaWtiUFcyVVJac0ZUSmpoNU04dmJ5bktfNnNRV2k5aFhTRTd4VFQ5eVRuSUZoZ3pUMXk0OWdnT2pXaWNLOEo3TXpNQUMyM1NYTkNLTjNzV0lTUDhqYnIxODBvVE9FSnUwYm0weFJyeHhTeHpQOXpMVFhQbzNsTUhNa0xwem5peV9fV1BGU2FFanZ1MEVJb2J6eVFEM1hpRVgtdlZteHVESWdz?oc=5",
+    "src": "Microsoft",
+    "tm": "2시간 전"
    },
    "metrics": {
-    "r126": 0.1502,
-    "rs": 0.1705,
+    "r126": 0.1542,
+    "rs": 0.1833,
     "breadth": 0.375,
-    "ext20": 0.0418,
-    "rsi14": 59.7,
+    "ext20": 0.0331,
+    "rsi14": 57.6,
     "volRatio": 1.47,
-    "curDD": -0.1004,
+    "curDD": -0.1051,
     "penalty": 0,
     "driver": 74
    }
@@ -129,35 +129,35 @@
    "warns": [
     "하락추세 가능 — 저가매수 아님"
    ],
-   "conf": 65,
+   "conf": 64,
    "confBand": "보통",
-   "score": -47,
+   "score": -50,
    "pts": [
-    "최근 6개월 -16.1% · S&P 500 대비 -14.1%p — 지수 하회 (12개월 -11.1%)",
-    "구성 4종목 중 4개 50일선 위 · 3개 3개월 상승 — 폭 88%, 참여 광범위",
-    "52주 고점 대비 -23.8% · 20일 이격 +3.9% · 변동성 지수 대비 2.1배 — 종합 -47/100 (리스크 −6)"
+    "최근 6개월 -16.3% · S&P 500 대비 -13.4%p — 지수 하회 (12개월 -15.7%)",
+    "구성 4종목 중 4개 50일선 위 · 2개 3개월 상승 — 폭 75%, 참여 광범위",
+    "52주 고점 대비 -25.1% · 20일 이격 +2.1% · 변동성 지수 대비 2.1배 — 종합 -50/100 (리스크 −6)"
    ],
-   "perf": -1.71,
+   "perf": -1.78,
    "lead": {
     "name": "GE버노바",
-    "pct": -0.28
+    "pct": -1.28
    },
    "picks": [
     {
      "name": "GE버노바",
-     "pct": -0.28
+     "pct": -1.28
     },
     {
      "name": "비스트라",
-     "pct": -2.95
+     "pct": -2.67
     },
     {
      "name": "콘스텔레이션",
-     "pct": -2.81
+     "pct": -1.4
     },
     {
      "name": "NRG에너지",
-     "pct": -0.81
+     "pct": -1.75
     }
    ],
    "cat": {
@@ -167,15 +167,15 @@
     "tm": "1일 전"
    },
    "metrics": {
-    "r126": -0.1612,
-    "rs": -0.1409,
-    "breadth": 0.875,
-    "ext20": 0.0393,
-    "rsi14": 55.4,
-    "volRatio": 2.12,
-    "curDD": -0.2384,
+    "r126": -0.1628,
+    "rs": -0.1337,
+    "breadth": 0.75,
+    "ext20": 0.0207,
+    "rsi14": 52.1,
+    "volRatio": 2.1,
+    "curDD": -0.2512,
     "penalty": 6,
-    "driver": -41
+    "driver": -44
    }
   },
   {
@@ -185,53 +185,53 @@
    "op": "op-buy",
    "opTxt": "비중확대",
    "warns": [],
-   "conf": 97,
+   "conf": 93,
    "confBand": "높음",
-   "score": 87,
+   "score": 71,
    "pts": [
-    "최근 6개월 +12.3% · S&P 500 대비 +14.3%p — 지수 상회 (12개월 +15.5%)",
+    "최근 6개월 +7.1% · S&P 500 대비 +10.0%p — 지수 상회 (12개월 +12.1%)",
     "구성 4종목 중 4개 50일선 위 · 4개 3개월 상승 — 폭 100%, 참여 광범위",
-    "52주 고점 대비 -7.3% · 20일 이격 +2.7% · 변동성 지수 대비 1.0배 — 종합 +87/100 (리스크 −0)"
+    "52주 고점 대비 -7.9% · 20일 이격 +1.9% · 변동성 지수 대비 1.0배 — 종합 +71/100 (리스크 −0)"
    ],
-   "perf": 0.69,
+   "perf": -0.61,
    "lead": {
-    "name": "록히드마틴",
-    "pct": 1.11
+    "name": "노스롭그루먼",
+    "pct": -0.26
    },
    "picks": [
     {
      "name": "RTX",
-     "pct": 0.16
+     "pct": -0.78
     },
     {
      "name": "록히드마틴",
-     "pct": 1.11
+     "pct": -0.86
     },
     {
      "name": "노스롭그루먼",
-     "pct": 0.86
+     "pct": -0.26
     },
     {
      "name": "제너럴다이내믹스",
-     "pct": 0.63
+     "pct": -0.54
     }
    ],
    "cat": {
     "ti": "Turkey Got Rid of Its Russian S-400s In Order To Rejoin F-35 program",
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOczcyYVNZVnpIN0ZJQTljSm93TjlPMk1VVFF2WjRHc3Q5QWtmTXBISHFyRzlWTzNDNEZSN05aYVRZNkM5NnhjR1N5ZWVTc2M0a3kyb2c1MElobHVDdDJDNVNhMDNBNlhfTEkxbUxiNlE1c3gwc3dTYVRmREZSWkpFZnIweEtuaFpFUktKbmFoS2VCUzF0ZGF3ak5heFVlaFhTbFE?oc=5",
     "src": "Мілітарний",
-    "tm": "21시간 전"
+    "tm": "1일 전"
    },
    "metrics": {
-    "r126": 0.1231,
-    "rs": 0.1434,
+    "r126": 0.0708,
+    "rs": 0.0999,
     "breadth": 1.0,
-    "ext20": 0.0269,
-    "rsi14": 63.8,
-    "volRatio": 1.0,
-    "curDD": -0.0733,
+    "ext20": 0.019,
+    "rsi14": 60.7,
+    "volRatio": 0.98,
+    "curDD": -0.0789,
     "penalty": 0,
-    "driver": 87
+    "driver": 71
    }
   },
   {
@@ -241,53 +241,53 @@
    "op": "op-hold",
    "opTxt": "중립",
    "warns": [],
-   "conf": 50,
+   "conf": 52,
    "confBand": "보통",
-   "score": -3,
+   "score": -9,
    "pts": [
-    "최근 6개월 -2.1% · S&P 500 대비 -0.1%p — 시장 수준 (12개월 +9.1%)",
+    "최근 6개월 -4.3% · S&P 500 대비 -1.4%p — 시장 수준 (12개월 +7.4%)",
     "구성 4종목 중 1개 50일선 위 · 3개 3개월 상승 — 폭 50%, 참여 보통",
-    "52주 고점 대비 -6.9% · 20일 이격 -0.4% · 변동성 지수 대비 0.7배 — 종합 -3/100 (리스크 −0)"
+    "52주 고점 대비 -7.2% · 20일 이격 -0.7% · 변동성 지수 대비 0.6배 — 종합 -9/100 (리스크 −0)"
    ],
-   "perf": -1.07,
+   "perf": -0.38,
    "lead": {
-    "name": "일라이릴리",
-    "pct": -0.82
+    "name": "유나이티드헬스",
+    "pct": 0.17
    },
    "picks": [
     {
      "name": "일라이릴리",
-     "pct": -0.82
+     "pct": -0.93
     },
     {
      "name": "노보노디스크",
-     "pct": -1.19
+     "pct": -0.33
     },
     {
      "name": "유나이티드헬스",
-     "pct": -1.23
+     "pct": 0.17
     },
     {
      "name": "애브비",
-     "pct": -1.03
+     "pct": -0.41
     }
    ],
    "cat": {
     "ti": "The Obesity-Drug Race Just Got Reset. Here's Where Lilly, Novo, Viking, and Pfizer Stand Heading Into 2027",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOHNOY1cwV0c1SFdlM2tPdXpiQ2RIYWFPV0hldzlPMnlqYnpEMV9Wejkxd3pzelZHRHczSlVZY2NEaXk4Z00ySnZQSFVMWlVvVjAyMlIycG43MVRYc2NwNW1SczFxM2lBUDZIaW01NTBsWnRUQ2NSRGlwYm1YYUlpYnM3Ymd2WnBGQ3FjWnZpNzQ?oc=5",
     "src": "Yahoo Finance",
-    "tm": "2일 전"
+    "tm": "3일 전"
    },
    "metrics": {
-    "r126": -0.0208,
-    "rs": -0.0005,
+    "r126": -0.0433,
+    "rs": -0.0143,
     "breadth": 0.5,
-    "ext20": -0.0041,
-    "rsi14": 47.5,
-    "volRatio": 0.71,
-    "curDD": -0.0686,
+    "ext20": -0.0069,
+    "rsi14": 45.8,
+    "volRatio": 0.63,
+    "curDD": -0.0722,
     "penalty": 0,
-    "driver": -3
+    "driver": -9
    }
   },
   {
@@ -299,18 +299,18 @@
    "warns": [
     "하락추세 가능 — 저가매수 아님"
    ],
-   "conf": 84,
+   "conf": 85,
    "confBand": "높음",
-   "score": -97,
+   "score": -99,
    "pts": [
-    "최근 6개월 -18.1% · S&P 500 대비 -16.1%p — 지수 하회 (12개월 -8.9%)",
+    "최근 6개월 -19.0% · S&P 500 대비 -16.1%p — 지수 하회 (12개월 -11.5%)",
     "구성 4종목 중 0개 50일선 위 · 0개 3개월 상승 — 폭 0%, 참여 제한적",
-    "52주 고점 대비 -24.0% · 20일 이격 -0.4% · 변동성 지수 대비 1.1배 — 종합 -97/100 (리스크 −0)"
+    "52주 고점 대비 -24.4% · 20일 이격 -0.8% · 변동성 지수 대비 1.1배 — 종합 -99/100 (리스크 −0)"
    ],
-   "perf": -1.18,
+   "perf": -0.68,
    "lead": {
-    "name": "JP모건",
-    "pct": -0.95
+    "name": "뱅크오브아메리카",
+    "pct": -0.45
    },
    "picks": [
     {
@@ -319,33 +319,33 @@
     },
     {
      "name": "골드만삭스",
-     "pct": -1.28
+     "pct": -0.77
     },
     {
      "name": "뱅크오브아메리카",
-     "pct": -1.04
+     "pct": -0.45
     },
     {
      "name": "모건스탠리",
-     "pct": -1.45
+     "pct": -0.55
     }
    ],
    "cat": {
     "ti": "Interest Rate Outlook and the Effects on U.S. Sectors",
     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZFZTZ3JjZ1lKLVNnZ1lFYjRrQ3N1TTlhc2pFZmJEd29BU1pfOWJ3SUlLWFNlRTZjSE5YcDRvSEVidHFaYlNsT2xPWm5mSTQxazZrTTd4RkdBRWlWcHYxMmtrQUVGX0VkVnBVMUJtRjZBN3JYMTV1MEY3NlBHRzNlUWxUN3RDMFl2WC1ZczJJQXFXMGFxTnhOZw?oc=5",
     "src": "J.P. Morgan",
-    "tm": "37일 전"
+    "tm": "38일 전"
    },
    "metrics": {
-    "r126": -0.1811,
-    "rs": -0.1608,
+    "r126": -0.1901,
+    "rs": -0.161,
     "breadth": 0.0,
-    "ext20": -0.0038,
-    "rsi14": 42.9,
-    "volRatio": 1.06,
-    "curDD": -0.2397,
+    "ext20": -0.0076,
+    "rsi14": 40.9,
+    "volRatio": 1.05,
+    "curDD": -0.2442,
     "penalty": 0,
-    "driver": -97
+    "driver": -99
    }
   },
   {
@@ -355,53 +355,53 @@
    "op": "op-buy",
    "opTxt": "비중확대",
    "warns": [],
-   "conf": 62,
+   "conf": 64,
    "confBand": "보통",
-   "score": 56,
+   "score": 60,
    "pts": [
-    "최근 6개월 +21.1% · S&P 500 대비 +23.2%p — 지수 상회 (12개월 +36.2%)",
-    "구성 4종목 중 1개 50일선 위 · 2개 3개월 상승 — 폭 38%, 참여 제한적",
-    "52주 고점 대비 -11.4% · 20일 이격 +2.8% · 변동성 지수 대비 1.5배 — 종합 +56/100 (리스크 −0)"
+    "최근 6개월 +20.7% · S&P 500 대비 +23.6%p — 지수 상회 (12개월 +33.0%)",
+    "구성 4종목 중 2개 50일선 위 · 2개 3개월 상승 — 폭 50%, 참여 보통",
+    "52주 고점 대비 -10.8% · 20일 이격 +3.5% · 변동성 지수 대비 1.4배 — 종합 +60/100 (리스크 −0)"
    ],
-   "perf": -0.91,
+   "perf": 0.58,
    "lead": {
-    "name": "엑슨모빌",
-    "pct": -0.63
+    "name": "셰브론",
+    "pct": 1.29
    },
    "picks": [
     {
      "name": "엑슨모빌",
-     "pct": -0.63
+     "pct": 1.19
     },
     {
      "name": "셰브론",
-     "pct": -0.93
+     "pct": 1.29
     },
     {
      "name": "코노코필립스",
-     "pct": -0.84
+     "pct": 0.74
     },
     {
      "name": "SLB",
-     "pct": -1.24
+     "pct": -0.89
     }
    ],
    "cat": {
-    "ti": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
-    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV203TFRDTS02VUFvcDZ6UG5GZFJwdUFwZUd0Rjg4d3ZBSFZOZnJNVGoxcjZpbWM4XzZxSk03RDNwTjBQcDlDNFVnVWdtdm5GMzlyTGV1MGItTERsSW9MajhZZ1A0NGxCSjM0ZHp4NE51OXFBZmZNeFZrTkZ4aTlWdEdITGRFSmg0bjRxcFdVczJWWF90RnhNUWs1MGdKTThlck9OS2N0cWRPMEHSAbABQVVfeXFMTjdkUy10QnVOcDBQV1Q0MzNfSllnRkxuQmJ1MFg0Ylg5SDBOd1pvaG1LMGRlUkt5RV9wVUlhaXBxSVpEd1dQWkpBRnJFLVdBN3M5d2xCY3B6NC1HZm5iaVEwTGo4enAtZVlObVZhWG9GY1VmMmdOYWxmdkJCSTgtNHdKRVZBTnNBQURzUDI3VWx1RHFNWE5MUjNtWTFFbWw4SGR5QmprR2s5TzRJVVM4Nmw?oc=5",
-    "src": "Crude Oil Prices Today | OilPrice.com",
-    "tm": "6시간 전"
+    "ti": "Current price of oil as of December 31, 2026",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FQUxWaS13TG5UTTBrc3RmdFQxRHNqV1ZZWXBHNDJ0OGUxck9pRGVad2RibFppTjV3Y0F5U0l3Sy16Ty1uMFhZUHBfNkJ5VHEycWk0Vk5xTG5RcUgwWDJQTnBB?oc=5",
+    "src": "Fortune",
+    "tm": "8시간 전"
    },
    "metrics": {
-    "r126": 0.2114,
-    "rs": 0.2317,
-    "breadth": 0.375,
-    "ext20": 0.0278,
-    "rsi14": 54.8,
-    "volRatio": 1.47,
-    "curDD": -0.1138,
+    "r126": 0.2071,
+    "rs": 0.2362,
+    "breadth": 0.5,
+    "ext20": 0.0353,
+    "rsi14": 56.5,
+    "volRatio": 1.45,
+    "curDD": -0.1081,
     "penalty": 0,
-    "driver": 56
+    "driver": 60
    }
   }
  ]
